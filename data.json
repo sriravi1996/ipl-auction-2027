@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Set 3 (capped wicketkeepers) under way: Shai Hope is the latest buy, to SRH for INR 3.8 crore. Biggest buy so far is Ben Stokes, to KKR for INR 14 crore. Four players sold so far.",
-    "lastUpdated": "2026-12-16T06:32:46Z",
+    "status": "Auction live in Goa. Set 4 (capped fast bowlers) under way: Avesh Khan is the latest buy, to CSK for INR 3.2 crore. Matheesha Pathirana is drawing a fierce bidding war between PBKS and MI, past INR 10 crore. Biggest buy so far is Ben Stokes, to KKR for INR 14 crore. Five players sold so far.",
+    "lastUpdated": "2026-12-16T06:50:41Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -241,6 +241,14 @@
           "nationality": "NZL",
           "photo": null,
           "time": "2026-12-16 11:47 IST"
+        },
+        {
+          "name": "Avesh Khan",
+          "role": "BOWL",
+          "price": 3.2,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 12:11 IST"
         }
       ],
       "replacements": []
