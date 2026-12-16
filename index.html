@@ -42,6 +42,12 @@
   .bar-track{background:var(--panel2);border-radius:6px;height:20px;overflow:hidden}
   .bar-fill{height:100%;border-radius:6px}
   .bar-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+  .pbar-row{display:grid;grid-template-columns:200px 1fr 92px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+  @media(max-width:640px){.pbar-row{grid-template-columns:128px 1fr 76px;font-size:12.5px}}
+  .newtag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.5px;background:var(--green);color:#06280f;
+    border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}
+  .capbar{display:flex;height:26px;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--panel2)}
+  .capbar div{height:100%}
   .teamhead{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
   .teamhead .badge{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;
     font-weight:800;font-size:20px;flex:0 0 auto}
@@ -141,6 +147,30 @@ function donut(el, counts, size){
     <text x="70" y="66" text-anchor="middle" fill="#eef1ff" font-size="20" font-weight="800">${total}</text>
     <text x="70" y="84" text-anchor="middle" fill="#9aa5c9" font-size="10">PLAYERS</text></svg>
     <div class="legend">${legend}</div></div>`;
+}
+
+function capBar(el, t){
+  const cap = DATA.meta.salaryCap || 130;
+  const ret = t.retentionSpend, auc = spent(t), rem = Math.max(cap - ret - auc, 0);
+  const seg = (v, c, label) => v > 0 ? `<div style="width:${(v / cap * 100).toFixed(1)}%;background:${c}" title="${label}: ${money(v)}"></div>` : "";
+  el.innerHTML = `<div class="capbar">${seg(ret, "#ffb020", "Retentions")}${seg(auc, "#2fbf71", "Auction buys")}${seg(rem, "#2a3560", "Still in purse")}</div>
+    <div class="legend" style="margin-top:8px">
+      <span style="margin-right:14px"><i style="background:#ffb020"></i>Retentions ${money(ret)}</span>
+      <span style="margin-right:14px"><i style="background:#2fbf71"></i>Auction buys ${money(auc)}</span>
+      <span><i style="background:#2a3560"></i>Still in purse ${money(rem)}</span>
+    </div>`;
+}
+
+function playerBars(el, t){
+  const boughtNames = new Set(t.bought.map(p => p.name));
+  const ps = squad(t).slice().sort((a, b) => (b.price || 0) - (a.price || 0));
+  const max = Math.max(...ps.map(p => p.price || 0), 1);
+  el.innerHTML = ps.map(p => `<div class="pbar-row">
+      <div>${esc(p.name)}${boughtNames.has(p.name) ? '<span class="newtag">NEW</span>' : ""}${p.nationality && p.nationality !== "IND" ? '<span style="color:var(--muted);font-size:11px"> · OS</span>' : ""}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${((p.price || 0) / max * 100).toFixed(1)}%;background:${ROLE_COLORS[p.role] || "#888"}"></div></div>
+      <div class="bar-val">${money(p.price)}</div></div>`).join("")
+    + `<div class="legend" style="margin-top:8px">${Object.entries(ROLE_COLORS).map(([r, col]) =>
+        `<span style="margin-right:14px"><i style="background:${col}"></i>${ROLE_LABEL[r]}</span>`).join("")}<span style="color:var(--muted)">NEW = bought at this auction · OS = overseas</span></div>`;
 }
 
 function roleCounts(players){
@@ -277,6 +307,10 @@ function renderTeam(t){
       <div class="stat"><b>${money(t.retentionSpend)}</b><span>Spent on retentions</span></div>
       <div class="stat"><b>${t.bought.length}</b><span>Players bought</span></div>
     </div>
+    <h3>Where the cap went</h3><div id="capBar"></div>
+    <h3>Squad value map</h3>
+    <p class="hint">Every player in the squad ranked by price and coloured by role. Bar length is relative to the squad's most expensive player.</p>
+    <div id="playerBars"></div>
     <h3>Bought at the 2027 auction</h3>${boughtRows}
     <h3>Replacement signings</h3>${repl}
     <h3>Squad role mix</h3><div id="teamDonut"></div>
@@ -287,6 +321,8 @@ function renderTeam(t){
     <div class="chips">${releasedChips}</div>
   </div>`;
   donut(document.getElementById("teamDonut"), counts, 140);
+  capBar(document.getElementById("capBar"), t);
+  playerBars(document.getElementById("playerBars"), t);
 }
 
 function render(){
