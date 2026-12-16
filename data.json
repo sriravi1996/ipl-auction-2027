@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Twenty eight players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore. Latest buy: Raj Limbani to LSG at the base price of INR 30 lakh in the uncapped fast bowlers set, after Onkar Tarmale to KKR, Pratyush Kumar to RCB and Abhilash Shetty to SRH, each also at INR 30 lakh.",
-    "lastUpdated": "2026-12-16T10:00:00Z",
+    "status": "Auction live in Goa. Thirty one players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys in the uncapped spinners set: Bailapudi Yeswanth to SRH, Kartik Chadha to PBKS for INR 70 lakh and Badal Rawat to RCB at the base price of INR 30 lakh.",
+    "lastUpdated": "2026-12-16T10:12:00Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -25,7 +25,8 @@
       "ESPNcricinfo IPL 2027 auction live blog, Dec 16, 2026",
       "Crictoday IPL 2027 auction live blog, Dec 16, 2026",
       "Heavy IPL 2027 auction sold players list, Dec 16, 2026",
-      "CricketAddictor IPL 2027 auction reports, Dec 16, 2026"
+      "CricketAddictor IPL 2027 auction reports, Dec 16, 2026",
+      "CricTracker IPL 2027 auction live blog, Dec 16, 2026"
     ]
   },
   "teams": [
@@ -1534,6 +1535,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 14:54 IST"
+        },
+        {
+          "name": "Kartik Chadha",
+          "role": "BOWL",
+          "price": 0.7,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:36 IST"
         }
       ],
       "replacements": []
@@ -1952,6 +1961,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 15:16 IST"
+        },
+        {
+          "name": "Badal Rawat",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:39 IST"
         }
       ],
       "replacements": []
@@ -2187,6 +2204,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 15:15 IST"
+        },
+        {
+          "name": "Bailapudi Yeswanth",
+          "role": "BOWL",
+          "price": 15.25,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:34 IST"
         }
       ],
       "replacements": []
