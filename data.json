@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Twenty one players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buy: Ravi Singh to SRH for INR 3.20 crore in the uncapped wicketkeepers set after the lunch break.",
-    "lastUpdated": "2026-12-16T09:31:57Z",
+    "status": "Auction live in Goa. Twenty three players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore. Latest buy: Siddharth Joon to LSG for INR 19.75 crore in the uncapped wicketkeepers set after the lunch break.",
+    "lastUpdated": "2026-12-16T09:41:19Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -24,7 +24,8 @@
       "Cricbuzz IPL 2027 auction live blog, Dec 16, 2026",
       "ESPNcricinfo IPL 2027 auction live blog, Dec 16, 2026",
       "Crictoday IPL 2027 auction live blog, Dec 16, 2026",
-      "Heavy IPL 2027 auction sold players list, Dec 16, 2026"
+      "Heavy IPL 2027 auction sold players list, Dec 16, 2026",
+      "CricketAddictor IPL 2027 auction reports, Dec 16, 2026"
     ]
   },
   "teams": [
@@ -1108,6 +1109,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:32 IST"
+        },
+        {
+          "name": "Siddharth Joon",
+          "role": "WK",
+          "price": 19.75,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:07 IST"
         }
       ],
       "replacements": []
@@ -1501,6 +1510,14 @@
           "nationality": "NZL",
           "photo": null,
           "time": "2026-12-16 12:47 IST"
+        },
+        {
+          "name": "Tejasvi Dahiya",
+          "role": "WK",
+          "price": 0.8,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 14:54 IST"
         }
       ],
       "replacements": []
