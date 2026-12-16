@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Twenty three players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore. Latest buy: Siddharth Joon to LSG for INR 19.75 crore in the uncapped wicketkeepers set after the lunch break.",
-    "lastUpdated": "2026-12-16T09:41:19Z",
+    "status": "Auction live in Goa. Twenty seven players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore. Latest buys in the uncapped fast bowlers set: Onkar Tarmale to KKR, Pratyush Kumar to RCB and Abhilash Shetty to SRH, each at the base price of INR 30 lakh, after Abishek Porel went to SRH for INR 3 crore.",
+    "lastUpdated": "2026-12-16T09:50:32Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -910,6 +910,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:41 IST"
+        },
+        {
+          "name": "Onkar Tarmale",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:19 IST"
         }
       ],
       "replacements": []
@@ -1928,6 +1936,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:50 IST"
+        },
+        {
+          "name": "Pratyush Kumar",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:16 IST"
         }
       ],
       "replacements": []
@@ -2147,6 +2163,22 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 14:45 IST"
+        },
+        {
+          "name": "Abishek Porel",
+          "role": "WK",
+          "price": 3.0,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:13 IST"
+        },
+        {
+          "name": "Abhilash Shetty",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 15:15 IST"
         }
       ],
       "replacements": []
