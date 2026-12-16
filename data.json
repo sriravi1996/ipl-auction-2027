@@ -9,7 +9,7 @@
     "totalSlots": 66,
     "overseasSlots": 25,
     "status": "Auction live in Goa. Thirty six players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys: Mahli Beardman to DC for INR 4.4 crore and Spencer Johnson to LSG for INR 2 crore at his base price. The capped fast bowlers set has finished and the auction is on a 30 minute break before the accelerated auction.",
-    "lastUpdated": "2026-12-16T10:50:32Z",
+    "lastUpdated": "2026-12-16T11:08:00Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -39,10 +39,10 @@
         "secondary": "#1D3A8F",
         "text": "#111111"
       },
-      "purseStart": 28.05,
-      "retentionSpend": 101.95,
-      "slotsOpen": 6,
-      "overseasSlotsOpen": 2,
+      "purseStart": 34.05,
+      "retentionSpend": 95.95,
+      "slotsOpen": 7,
+      "overseasSlotsOpen": 3,
       "retained": [
         {
           "name": "Sanju Samson",
@@ -165,13 +165,6 @@
           "photo": "assets/players/akeal-hosein.jpg"
         },
         {
-          "name": "Liam Livingstone",
-          "role": "AR",
-          "price": 6.0,
-          "nationality": "ENG",
-          "photo": "assets/players/liam-livingstone.jpg"
-        },
-        {
           "name": "Jack Edwards",
           "role": "AR",
           "price": 3.0,
@@ -236,6 +229,12 @@
           "name": "Spencer Johnson",
           "role": "BOWL",
           "price": null
+        },
+        {
+          "name": "Liam Livingstone",
+          "role": "AR",
+          "price": null,
+          "note": "Withdrew from the IPL hours before the auction, PSL move to Karachi Kings"
         }
       ],
       "bought": [
@@ -956,10 +955,10 @@
         "secondary": "#A4E635",
         "text": "#FFFFFF"
       },
-      "purseStart": 47.45,
-      "retentionSpend": 82.55,
-      "slotsOpen": 7,
-      "overseasSlotsOpen": 3,
+      "purseStart": 50.85,
+      "retentionSpend": 79.15,
+      "slotsOpen": 8,
+      "overseasSlotsOpen": 4,
       "retained": [
         {
           "name": "Abdul Samad",
@@ -1060,13 +1059,6 @@
           "photo": "assets/players/ayush-badoni.jpg"
         },
         {
-          "name": "Mitchell Marsh",
-          "role": "AR",
-          "price": 3.4,
-          "nationality": "AUS",
-          "photo": "assets/players/mitchell-marsh.jpg"
-        },
-        {
           "name": "Kuldeep Yadav",
           "role": "BOWL",
           "price": 13.25,
@@ -1124,6 +1116,12 @@
         {
           "name": "Himmat Singh",
           "role": "BAT"
+        },
+        {
+          "name": "Mitchell Marsh",
+          "role": "AR",
+          "price": null,
+          "note": "Withdrew from the IPL before the auction, PSL move; was in line to captain LSG"
         }
       ],
       "bought": [
@@ -1371,10 +1369,10 @@
         "secondary": "#ED1B24",
         "text": "#FFFFFF"
       },
-      "purseStart": 18.6,
-      "retentionSpend": 111.4,
-      "slotsOpen": 6,
-      "overseasSlotsOpen": 2,
+      "purseStart": 25.6,
+      "retentionSpend": 104.4,
+      "slotsOpen": 7,
+      "overseasSlotsOpen": 3,
       "retained": [
         {
           "name": "Harnoor Singh Pannu",
@@ -1468,13 +1466,6 @@
           "photo": "assets/players/harpreet-brar.jpg"
         },
         {
-          "name": "Marco Jansen",
-          "role": "AR",
-          "price": 7.0,
-          "nationality": "RSA",
-          "photo": "assets/players/marco-jansen.jpg"
-        },
-        {
           "name": "Marcus Stoinis",
           "role": "AR",
           "price": 11.0,
@@ -1541,6 +1532,12 @@
           "name": "Vishal Nishad",
           "role": "BOWL",
           "price": null
+        },
+        {
+          "name": "Marco Jansen",
+          "role": "AR",
+          "price": null,
+          "note": "Withdrew from the IPL on Nov 30, before the auction"
         }
       ],
       "bought": [
