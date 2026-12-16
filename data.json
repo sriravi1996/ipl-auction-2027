@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Forty six players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys in the accelerated round: Paul Walter to DC for INR 5.2 crore, and Rahul Kumar to MI, Aryaman Singh to DC, Daksh Kamra to CSK and Sairaj Patil to KKR, each for INR 30 lakh.",
-    "lastUpdated": "2026-12-16T11:53:00Z",
+    "status": "Auction live in Goa, accelerated round under way. Forty eight players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys: Bangladesh pacer Nahid Rana to RR for INR 15 crore and Divyansh Joshi to MI for INR 30 lakh.",
+    "lastUpdated": "2026-12-16T12:04:00Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -29,7 +29,8 @@
       "CricTracker IPL 2027 auction live blog, Dec 16, 2026",
       "Wisden IPL 2027 auction live blog, Dec 16, 2026",
       "MyKhel IPL 2027 auction live blog, Dec 16, 2026",
-      "Crex IPL 2027 auction live blog, Dec 16, 2026"
+      "Crex IPL 2027 auction live blog, Dec 16, 2026",
+      "Hindu BusinessLine IPL 2027 auction live blog, Dec 16, 2026 (Nahid Rana and Divyansh Joshi sales cross-check)"
     ]
   },
   "teams": [
@@ -1439,6 +1440,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 17:14 IST"
+        },
+        {
+          "name": "Divyansh Joshi",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 17:22 IST"
         }
       ],
       "replacements": []
@@ -1858,6 +1867,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:46 IST"
+        },
+        {
+          "name": "Nahid Rana",
+          "role": "BOWL",
+          "price": 15.0,
+          "nationality": "BAN",
+          "photo": null,
+          "time": "2026-12-16 17:30 IST"
         }
       ],
       "replacements": []
