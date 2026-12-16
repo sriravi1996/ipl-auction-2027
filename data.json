@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa, second accelerated round under way. Sixty three players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys: Rohan Rana to LSG for INR 30 lakh and Yash Rathod to GT for INR 30 lakh, plus James Coles to RR for INR 7.2 crore, Rachin Ravindra to SRH for INR 2 crore and Dushmantha Chameera to LSG for INR 1 crore.",
-    "lastUpdated": "2026-12-16T13:10:48Z",
+    "status": "Auction concluded in Goa. Sixty eight players sold for a total of INR 223.25 crore. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore, uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore and Nahid Rana to RR for INR 15 crore. Final buys in the last accelerated round: Nikhil Chaudhary to PBKS for INR 1 crore, Richard Gleeson to PBKS for INR 1.5 crore, Aman Khan to PBKS for INR 30 lakh, Shamar Joseph to KKR for INR 75 lakh and Emanjot Singh Chahal to LSG for INR 30 lakh. Final squads are set for all ten teams.",
+    "lastUpdated": "2026-12-16T13:24:00Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -33,7 +33,8 @@
       "Hindu BusinessLine IPL 2027 auction live blog, Dec 16, 2026 (Nahid Rana and Divyansh Joshi sales cross-check)",
       "CricTracker IPL 2027 auction live blog, Dec 16, 2026 (second accelerated round sales)",
       "ESPNcricinfo, Cricbuzz and Hindu BusinessLine IPL 2027 auction live blogs, Dec 16, 2026 (second accelerated round, James Coles, Rachin Ravindra, Chameera and base price sales)",
-      "Hindu BusinessLine and Cricbuzz IPL 2027 auction live blogs, Dec 16, 2026 (Rohan Rana and Yash Rathod sales, second accelerated round)"
+      "Hindu BusinessLine and Cricbuzz IPL 2027 auction live blogs, Dec 16, 2026 (Rohan Rana and Yash Rathod sales, second accelerated round)",
+      "Cricbuzz IPL 2027 auction live blog and final squad lists, and Sportstar PBKS live squad updates, Dec 16, 2026 (final accelerated round sales, auction concluded)"
     ]
   },
   "teams": [
@@ -1045,6 +1046,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 18:12 IST"
+        },
+        {
+          "name": "Shamar Joseph",
+          "role": "BOWL",
+          "price": 0.75,
+          "nationality": "WI",
+          "photo": null,
+          "time": "2026-12-16 18:45 IST"
         }
       ],
       "replacements": []
@@ -1283,6 +1292,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 18:31 IST"
+        },
+        {
+          "name": "Emanjot Singh Chahal",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 18:45 IST"
         }
       ],
       "replacements": []
@@ -1747,6 +1764,30 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 15:36 IST"
+        },
+        {
+          "name": "Nikhil Chaudhary",
+          "role": "AR",
+          "price": 1.0,
+          "nationality": "AUS",
+          "photo": null,
+          "time": "2026-12-16 18:45 IST"
+        },
+        {
+          "name": "Richard Gleeson",
+          "role": "BOWL",
+          "price": 1.5,
+          "nationality": "ENG",
+          "photo": null,
+          "time": "2026-12-16 18:45 IST"
+        },
+        {
+          "name": "Aman Khan",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 18:45 IST"
         }
       ],
       "replacements": []
