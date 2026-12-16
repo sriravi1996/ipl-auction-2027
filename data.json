@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Thirteen players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buy: Nitish Rana to CSK for INR 0.50 crore.",
-    "lastUpdated": "2026-12-16T08:00:57Z",
+    "status": "Auction live in Goa. Fifteen players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buys: Shahrukh Khan to RCB for INR 1.60 crore and Uday Saharan to LSG for INR 6.40 crore.",
+    "lastUpdated": "2026-12-16T08:11:03Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -1074,6 +1074,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 12:52 IST"
+        },
+        {
+          "name": "Uday Saharan",
+          "role": "BAT",
+          "price": 6.4,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:32 IST"
         }
       ],
       "replacements": []
@@ -1852,7 +1860,16 @@
           "price": null
         }
       ],
-      "bought": [],
+      "bought": [
+        {
+          "name": "Shahrukh Khan",
+          "role": "BAT",
+          "price": 1.6,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:35 IST"
+        }
+      ],
       "replacements": []
     },
     {
