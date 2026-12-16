@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Twelve players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buys: Trent Boult to PBKS for INR 5.20 crore, Deepak Chahar to LSG for INR 4 crore, Tushar Deshpande to CSK for INR 3.20 crore.",
-    "lastUpdated": "2026-12-16T07:31:23Z",
+    "status": "Auction live in Goa. Thirteen players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buy: Nitish Rana to CSK for INR 0.50 crore.",
+    "lastUpdated": "2026-12-16T08:00:57Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -258,6 +258,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 12:57 IST"
+        },
+        {
+          "name": "Nitish Rana",
+          "role": "BAT",
+          "price": 0.5,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:24 IST"
         }
       ],
       "replacements": []
