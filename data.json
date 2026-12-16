@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Fifteen players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buys: Shahrukh Khan to RCB for INR 1.60 crore and Uday Saharan to LSG for INR 6.40 crore.",
-    "lastUpdated": "2026-12-16T08:11:03Z",
+    "status": "Auction live in Goa. Twenty players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buys: Manvanth Kumar to RCB for INR 0.30 crore, Sukhdeep Singh Bajwa to DC for INR 1 crore and Vikalp Tiwari to RR for INR 2.60 crore.",
+    "lastUpdated": "2026-12-16T08:21:59Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -22,7 +22,9 @@
       "Hindu BusinessLine IPL 2027 auction live blog, Dec 16, 2026",
       "IPL official auction portal (iplt20.com/auction/2027), sold list, Dec 16, 2026",
       "Cricbuzz IPL 2027 auction live blog, Dec 16, 2026",
-      "ESPNcricinfo IPL 2027 auction live blog, Dec 16, 2026"
+      "ESPNcricinfo IPL 2027 auction live blog, Dec 16, 2026",
+      "Crictoday IPL 2027 auction live blog, Dec 16, 2026",
+      "Heavy IPL 2027 auction sold players list, Dec 16, 2026"
     ]
   },
   "teams": [
@@ -266,6 +268,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:24 IST"
+        },
+        {
+          "name": "Prashant Veer",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:42 IST"
         }
       ],
       "replacements": []
@@ -460,6 +470,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 12:35 IST"
+        },
+        {
+          "name": "Sukhdeep Singh Bajwa",
+          "role": "AR",
+          "price": 1.0,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:49 IST"
         }
       ],
       "replacements": []
@@ -883,6 +901,14 @@
           "nationality": "ENG",
           "photo": null,
           "time": "2026-12-16 11:58 IST"
+        },
+        {
+          "name": "Nehal Wadhera",
+          "role": "BAT",
+          "price": 6.0,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:41 IST"
         }
       ],
       "replacements": []
@@ -1670,7 +1696,16 @@
           "price": null
         }
       ],
-      "bought": [],
+      "bought": [
+        {
+          "name": "Vikalp Tiwari",
+          "role": "AR",
+          "price": 2.6,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:46 IST"
+        }
+      ],
       "replacements": []
     },
     {
@@ -1868,6 +1903,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:35 IST"
+        },
+        {
+          "name": "Manvanth Kumar",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 13:50 IST"
         }
       ],
       "replacements": []
