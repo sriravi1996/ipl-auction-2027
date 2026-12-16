@@ -57,6 +57,12 @@
   .pcard .pr{margin-top:6px;font-size:15px;font-weight:700;color:var(--green)}
   .pcard .nt{margin-top:4px;font-size:11.5px;color:var(--muted);line-height:1.35}
   .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .rolehead{margin:16px 0 8px;font-size:14px;font-weight:700;color:var(--text)}
+  .rolehead span{color:var(--muted);font-weight:600}
+  .thumb{width:38px;height:38px;border-radius:50%;object-fit:cover;vertical-align:middle}
+  .thumbav{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:13px;vertical-align:middle}
+  td .pname{margin-left:10px}
   .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px}
   .chip small{color:var(--muted)}
   .feed-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
@@ -88,11 +94,13 @@
 <footer>
   <div id="sources"></div>
   <div>Prices are in INR crore. Bought data updates live during the auction; refresh this page for the latest sales.
-  Photos show only where a verified image is available; other players use an initials placeholder so nobody is pictured by mistake.</div>
+  Player photos are the official IPL headshots from iplt20.com, saved locally with this site; a player whose official photo is not published yet uses an initials placeholder. Players traded in this season may appear in their previous team's colours until the IPL publishes new photos.</div>
 </footer>
 
 <script>
 const ROLE_LABEL = {BAT:"Batter", BOWL:"Bowler", AR:"All-rounder", WK:"Wicketkeeper"};
+const ROLE_ORDER = ["WK","BAT","AR","BOWL"];
+const ROLE_GROUP_LABEL = {WK:"Wicketkeepers", BAT:"Batters", AR:"All-Rounders", BOWL:"Bowlers"};
 const ROLE_COLORS = {BAT:"#ffb020", BOWL:"#4da3ff", AR:"#2fbf71", WK:"#c77dff"};
 const money = n => (n === null || n === undefined) ? "n/a" : "₹" + (Math.round(n * 100) / 100).toString() + " cr";
 let DATA = null, activeTab = "overview";
@@ -139,6 +147,35 @@ function roleCounts(players){
   const c = {BAT:0, BOWL:0, AR:0, WK:0};
   players.forEach(p => { if (c[p.role] !== undefined) c[p.role]++; });
   return c;
+}
+
+function groupedCards(players, team, showPrice){
+  return ROLE_ORDER.map(role => {
+    const ps = players.filter(p => p.role === role);
+    if (!ps.length) return "";
+    return `<div class="rolehead">${ROLE_GROUP_LABEL[role]} <span>(${ps.length})</span></div>
+      <div class="players">${ps.map(p => playerCard(p, team, showPrice)).join("")}</div>`;
+  }).join("");
+}
+
+function thumb(p, team){
+  return p.photo
+    ? `<img class="thumb" src="${esc(p.photo)}" alt="${esc(p.name)}" onerror="this.outerHTML='<span class=\\'thumbav\\' style=\\'background:${team.colors.primary};color:${team.colors.text}\\'>${initials(p.name)}</span>'">`
+    : `<span class="thumbav" style="background:${team.colors.primary};color:${team.colors.text}">${initials(p.name)}</span>`;
+}
+
+function groupedRetainedTable(players, team){
+  return ROLE_ORDER.map(role => {
+    const ps = players.filter(p => p.role === role);
+    if (!ps.length) return "";
+    const rows = ps.map(p =>
+      `<tr><td>${thumb(p, team)}<span class="pname">${esc(p.name)}</span></td>
+       <td>${p.nationality && p.nationality !== "IND" ? "Overseas" : "Indian"}</td>
+       <td class="num">${p.price ? money(p.price) : "n/a"}</td></tr>`).join("");
+    return `<div class="rolehead">${ROLE_GROUP_LABEL[role]} <span>(${ps.length})</span></div>
+      <table><thead><tr><th>Player</th><th>Type</th><th class="num">Retention price</th></tr></thead>
+      <tbody>${rows}</tbody></table>`;
+  }).join("");
 }
 
 function playerCard(p, team, showPrice){
@@ -218,15 +255,12 @@ function renderOverview(){
 function renderTeam(t){
   const rem = remaining(t), sp = spent(t);
   const counts = roleCounts(squad(t));
-  const boughtRows = t.bought.length ? `<div class="players">${t.bought.map(p => playerCard(p, t, true)).join("")}</div>`
+  const boughtRows = t.bought.length ? groupedCards(t.bought, t, true)
     : `<div class="empty">No buys recorded yet for ${esc(t.name)}. Sales will appear here live during the auction.</div>`;
   const repl = (t.replacements && t.replacements.length)
-    ? `<div class="players">${t.replacements.map(p => playerCard(p, t, true)).join("")}</div>`
+    ? groupedCards(t.replacements, t, true)
     : `<div class="empty">No replacement signings announced yet.</div>`;
-  const retainedRows = t.retained.map(p =>
-    `<tr><td>${esc(p.name)}</td><td>${ROLE_LABEL[p.role] || esc(p.role)}</td>
-     <td>${p.nationality && p.nationality !== "IND" ? "Overseas" : "Indian"}</td>
-     <td class="num">${p.price ? money(p.price) : "n/a"}</td></tr>`).join("");
+  const retainedRows = groupedRetainedTable(t.retained, t);
   const releasedChips = t.released.map(p =>
     `<span class="chip">${esc(p.name)} <small>· ${ROLE_LABEL[p.role] || esc(p.role)}${p.note ? " · " + esc(p.note) : ""}</small></span>`).join("");
   document.getElementById("main").innerHTML = `
@@ -246,10 +280,9 @@ function renderTeam(t){
     <h3>Bought at the 2027 auction</h3>${boughtRows}
     <h3>Replacement signings</h3>${repl}
     <h3>Squad role mix</h3><div id="teamDonut"></div>
-    <h3>Retained players</h3>
-    <table><thead><tr><th>Player</th><th>Role</th><th>Type</th><th class="num">Retention price</th></tr></thead>
-    <tbody>${retainedRows}</tbody></table>
-    <p class="hint" style="margin-top:8px">Retention price shown only where the figure was publicly reported; n/a means the price was not published in the sources used.</p>
+    <h3>Retained players, by role</h3>
+    ${retainedRows}
+    <p class="hint" style="margin-top:8px">Retention prices are the official fees published with the IPL 2027 retention announcement and cross-checked against the IPL website squad data.</p>
     <h3>Released before the auction (${t.released.length})</h3>
     <div class="chips">${releasedChips}</div>
   </div>`;

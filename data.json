@@ -1,1756 +1,1952 @@
 {
- "meta": {
-  "title": "IPL 2027 Player Auction",
-  "venue": "ITC Grand Goa, Goa",
-  "date": "Wednesday, December 16, 2026",
-  "startTimeIST": "11:00 AM IST",
-  "salaryCap": 130.0,
-  "playersInAuction": 282,
-  "totalSlots": 66,
-  "overseasSlots": 25,
-  "status": "Auction starts 11:00 AM IST on Dec 16, 2026. Bought data updates live during the auction.",
-  "lastUpdated": "2026-12-15T21:00:00-08:00",
-  "sources": [
-   "Wisden, IPL 2027 retention list (Nov 17, 2026)",
-   "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
-   "IPL official retention release (Nov 18, 2026)"
+  "meta": {
+    "title": "IPL 2027 Player Auction",
+    "venue": "ITC Grand Goa, Goa",
+    "date": "Wednesday, December 16, 2026",
+    "startTimeIST": "11:00 AM IST",
+    "salaryCap": 130.0,
+    "playersInAuction": 282,
+    "totalSlots": 66,
+    "overseasSlots": 25,
+    "status": "Auction starts 11:00 AM IST on Dec 16, 2026. Bought data updates live during the auction.",
+    "lastUpdated": "2026-12-16T05:21:50Z",
+    "sources": [
+      "Wisden, IPL 2027 retention list (Nov 17, 2026)",
+      "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
+      "IPL official retention release (Nov 18, 2026)",
+      "IPL media advisory, TATA IPL 2027 Player Retentions announced, 18 Nov 2026 (official retained lists, fees and team purse figures)",
+      "IPL official website squad data (iplt20.com) cross-check for retention fees, roles and player headshots",
+      "Sportskeeda and iplretention.in retention fee lists (cross-checks)"
+    ]
+  },
+  "teams": [
+    {
+      "code": "CSK",
+      "name": "Chennai Super Kings",
+      "city": "Chennai",
+      "colors": {
+        "primary": "#FDB913",
+        "secondary": "#1D3A8F",
+        "text": "#111111"
+      },
+      "purseStart": 28.05,
+      "retentionSpend": 101.95,
+      "slotsOpen": 6,
+      "overseasSlotsOpen": 2,
+      "retained": [
+        {
+          "name": "Sanju Samson",
+          "role": "WK",
+          "price": 18.0,
+          "note": "Traded in from RR ahead of the 2027 season",
+          "nationality": "IND",
+          "photo": "assets/players/sanju-samson.jpg"
+        },
+        {
+          "name": "Ruturaj Gaikwad",
+          "role": "BAT",
+          "price": 18.0,
+          "nationality": "IND",
+          "photo": "assets/players/ruturaj-gaikwad.jpg"
+        },
+        {
+          "name": "Ayush Mhatre",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/ayush-mhatre.jpg"
+        },
+        {
+          "name": "Dewald Brevis",
+          "role": "BAT",
+          "price": 2.2,
+          "nationality": "RSA",
+          "photo": "assets/players/dewald-brevis.jpg"
+        },
+        {
+          "name": "Urvil Patel",
+          "role": "WK",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/urvil-patel.jpg"
+        },
+        {
+          "name": "Kartik Sharma",
+          "role": "WK",
+          "price": 14.2,
+          "nationality": "IND",
+          "photo": "assets/players/kartik-sharma.jpg"
+        },
+        {
+          "name": "Sarfaraz Khan",
+          "role": "BAT",
+          "price": 0.75,
+          "nationality": "IND",
+          "photo": "assets/players/sarfaraz-khan.jpg"
+        },
+        {
+          "name": "Anshul Kamboj",
+          "role": "BOWL",
+          "price": 3.4,
+          "nationality": "IND",
+          "photo": "assets/players/anshul-kamboj.jpg"
+        },
+        {
+          "name": "Gurjapneet Singh",
+          "role": "BOWL",
+          "price": 2.2,
+          "nationality": "IND",
+          "photo": "assets/players/gurjapneet-singh.jpg"
+        },
+        {
+          "name": "Mukesh Choudhary",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/mukesh-choudhary.jpg"
+        },
+        {
+          "name": "Noor Ahmad",
+          "role": "BOWL",
+          "price": 10.0,
+          "nationality": "AFG",
+          "photo": "assets/players/noor-ahmad.jpg"
+        },
+        {
+          "name": "Rahul Chahar",
+          "role": "BOWL",
+          "price": 5.2,
+          "nationality": "IND",
+          "photo": "assets/players/rahul-chahar.jpg"
+        },
+        {
+          "name": "Jamie Overton",
+          "role": "AR",
+          "price": 1.5,
+          "nationality": "ENG",
+          "photo": "assets/players/jamie-overton.jpg"
+        },
+        {
+          "name": "Ramakrishna Ghosh",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/ramakrishna-ghosh.jpg"
+        },
+        {
+          "name": "Shivam Dube",
+          "role": "AR",
+          "price": 12.0,
+          "nationality": "IND",
+          "photo": "assets/players/shivam-dube.jpg"
+        },
+        {
+          "name": "Shreyas Gopal",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/shreyas-gopal.jpg"
+        },
+        {
+          "name": "Akeal Hosein",
+          "role": "BOWL",
+          "price": 2.0,
+          "nationality": "WI",
+          "photo": "assets/players/akeal-hosein.jpg"
+        },
+        {
+          "name": "Liam Livingstone",
+          "role": "AR",
+          "price": 6.0,
+          "nationality": "ENG",
+          "photo": "assets/players/liam-livingstone.jpg"
+        },
+        {
+          "name": "Jack Edwards",
+          "role": "AR",
+          "price": 3.0,
+          "note": "Traded in from SRH",
+          "nationality": "AUS",
+          "photo": "assets/players/jack-edwards.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Matthew Short",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Matt Henry",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Zak Foulkes",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Prashant Veer",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Aman Khan",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Kuldip Yadav",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Akash Madhwal",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Dian Forrester",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Macneil Noronha",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "MS Dhoni",
+          "role": "WK",
+          "price": null,
+          "note": "Retired; stays on as CSK team mentor"
+        },
+        {
+          "name": "Spencer Johnson",
+          "role": "BOWL",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "DC",
+      "name": "Delhi Capitals",
+      "city": "Delhi",
+      "colors": {
+        "primary": "#17479E",
+        "secondary": "#EF1C24",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 39.5,
+      "retentionSpend": 90.5,
+      "slotsOpen": 9,
+      "overseasSlotsOpen": 4,
+      "retained": [
+        {
+          "name": "Ashutosh Sharma",
+          "role": "BAT",
+          "price": 3.8,
+          "nationality": "IND",
+          "photo": "assets/players/ashutosh-sharma.jpg"
+        },
+        {
+          "name": "KL Rahul",
+          "role": "WK",
+          "price": 14.0,
+          "nationality": "IND",
+          "photo": "assets/players/kl-rahul.jpg"
+        },
+        {
+          "name": "Sameer Rizvi",
+          "role": "BAT",
+          "price": 0.95,
+          "nationality": "IND",
+          "photo": "assets/players/sameer-rizvi.jpg"
+        },
+        {
+          "name": "Tristan Stubbs",
+          "role": "BAT",
+          "price": 10.0,
+          "nationality": "RSA",
+          "photo": "assets/players/tristan-stubbs.jpg"
+        },
+        {
+          "name": "David Miller",
+          "role": "BAT",
+          "price": 2.0,
+          "nationality": "RSA",
+          "photo": "assets/players/david-miller.jpg"
+        },
+        {
+          "name": "Kyle Jamieson",
+          "role": "BOWL",
+          "price": 2.0,
+          "nationality": "NZL",
+          "photo": "assets/players/kyle-jamieson.jpg"
+        },
+        {
+          "name": "Lungi Ngidi",
+          "role": "BOWL",
+          "price": 2.0,
+          "nationality": "RSA",
+          "photo": "assets/players/lungi-ngidi.jpg"
+        },
+        {
+          "name": "Prithvi Shaw",
+          "role": "BAT",
+          "price": 0.75,
+          "nationality": "IND",
+          "photo": "assets/players/prithvi-shaw.jpg"
+        },
+        {
+          "name": "Mukesh Kumar",
+          "role": "BOWL",
+          "price": 8.0,
+          "nationality": "IND",
+          "photo": "assets/players/mukesh-kumar.jpg"
+        },
+        {
+          "name": "Tripurana Vijay",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/tripurana-vijay.jpg"
+        },
+        {
+          "name": "Auqib Nabi",
+          "role": "BOWL",
+          "price": 8.4,
+          "nationality": "IND",
+          "photo": "assets/players/auqib-nabi.jpg"
+        },
+        {
+          "name": "Axar Patel",
+          "role": "AR",
+          "price": 16.5,
+          "nationality": "IND",
+          "photo": "assets/players/axar-patel.jpg"
+        },
+        {
+          "name": "Madhav Tiwari",
+          "role": "AR",
+          "price": 0.4,
+          "nationality": "IND",
+          "photo": "assets/players/madhav-tiwari.jpg"
+        },
+        {
+          "name": "Vipraj Nigam",
+          "role": "AR",
+          "price": 0.5,
+          "nationality": "IND",
+          "photo": "assets/players/vipraj-nigam.jpg"
+        },
+        {
+          "name": "Rishabh Pant",
+          "role": "WK",
+          "price": 15.0,
+          "note": "Traded in from LSG in a swap deal at a revised fee",
+          "nationality": "IND",
+          "photo": "assets/players/rishabh-pant.jpg"
+        },
+        {
+          "name": "Zeeshan Ansari",
+          "role": "BOWL",
+          "price": 0.4,
+          "note": "Traded in from SRH",
+          "nationality": "IND",
+          "photo": "assets/players/zeeshan-ansari.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Nitish Rana",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Abishek Porel",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Pathum Nissanka",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Ben Duckett",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Karun Nair",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Sahil Parakh",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Dushmantha Chameera",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Rehan Ahmed",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Mitchell Starc",
+          "role": "BOWL",
+          "price": null,
+          "note": "Released after opting to skip the season for workload management"
+        },
+        {
+          "name": "Ajay Mandal",
+          "role": "AR",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "GT",
+      "name": "Gujarat Titans",
+      "city": "Ahmedabad",
+      "colors": {
+        "primary": "#B8860B",
+        "secondary": "#1C1C1C",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 8.75,
+      "retentionSpend": 121.25,
+      "slotsOpen": 3,
+      "overseasSlotsOpen": 2,
+      "retained": [
+        {
+          "name": "Anuj Rawat",
+          "role": "WK",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/anuj-rawat.jpg"
+        },
+        {
+          "name": "Jos Buttler",
+          "role": "WK",
+          "price": 15.75,
+          "nationality": "ENG",
+          "photo": "assets/players/jos-buttler.jpg"
+        },
+        {
+          "name": "Kumar Kushagra",
+          "role": "WK",
+          "price": 0.65,
+          "nationality": "IND",
+          "photo": "assets/players/kumar-kushagra.jpg"
+        },
+        {
+          "name": "Sai Sudharsan",
+          "role": "BAT",
+          "price": 8.5,
+          "nationality": "IND",
+          "photo": "assets/players/sai-sudharsan.jpg"
+        },
+        {
+          "name": "Shubman Gill",
+          "role": "BAT",
+          "price": 16.5,
+          "nationality": "IND",
+          "photo": "assets/players/shubman-gill.jpg"
+        },
+        {
+          "name": "Tom Banton",
+          "role": "WK",
+          "price": 2.0,
+          "nationality": "ENG",
+          "photo": "assets/players/tom-banton.jpg"
+        },
+        {
+          "name": "Gurnoor Brar",
+          "role": "BOWL",
+          "price": 1.3,
+          "nationality": "IND",
+          "photo": "assets/players/gurnoor-brar.jpg"
+        },
+        {
+          "name": "Kagiso Rabada",
+          "role": "BOWL",
+          "price": 10.75,
+          "nationality": "RSA",
+          "photo": "assets/players/kagiso-rabada.jpg"
+        },
+        {
+          "name": "Mohammed Siraj",
+          "role": "BOWL",
+          "price": 12.25,
+          "nationality": "IND",
+          "photo": "assets/players/mohammed-siraj.jpg"
+        },
+        {
+          "name": "Arshad Khan",
+          "role": "AR",
+          "price": 1.3,
+          "nationality": "IND",
+          "photo": "assets/players/arshad-khan.jpg"
+        },
+        {
+          "name": "Prasidh Krishna",
+          "role": "BOWL",
+          "price": 9.5,
+          "nationality": "IND",
+          "photo": "assets/players/prasidh-krishna.jpg"
+        },
+        {
+          "name": "Sai Kishore",
+          "role": "BOWL",
+          "price": 2.0,
+          "nationality": "IND",
+          "photo": "assets/players/sai-kishore.jpg"
+        },
+        {
+          "name": "Rashid Khan",
+          "role": "BOWL",
+          "price": 18.0,
+          "nationality": "AFG",
+          "photo": "assets/players/rashid-khan.jpg"
+        },
+        {
+          "name": "Ashok Sharma",
+          "role": "BOWL",
+          "price": 0.9,
+          "nationality": "IND",
+          "photo": "assets/players/ashok-sharma.jpg"
+        },
+        {
+          "name": "Glenn Phillips",
+          "role": "AR",
+          "price": 2.0,
+          "nationality": "NZL",
+          "photo": "assets/players/glenn-phillips.jpg"
+        },
+        {
+          "name": "Jayant Yadav",
+          "role": "AR",
+          "price": 0.75,
+          "nationality": "IND",
+          "photo": "assets/players/jayant-yadav.jpg"
+        },
+        {
+          "name": "Manav Suthar",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/manav-suthar.jpg"
+        },
+        {
+          "name": "Nishant Sindhu",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/nishant-sindhu.jpg"
+        },
+        {
+          "name": "Rahul Tewatia",
+          "role": "AR",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/rahul-tewatia.jpg"
+        },
+        {
+          "name": "Washington Sundar",
+          "role": "AR",
+          "price": 3.2,
+          "nationality": "IND",
+          "photo": "assets/players/washington-sundar.jpg"
+        },
+        {
+          "name": "Jason Holder",
+          "role": "AR",
+          "price": 7.0,
+          "nationality": "WI",
+          "photo": "assets/players/jason-holder.jpg"
+        },
+        {
+          "name": "Harshal Patel",
+          "role": "BOWL",
+          "price": 4.0,
+          "note": "Traded in from SRH",
+          "nationality": "IND",
+          "photo": "assets/players/harshal-patel.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Ishant Sharma",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Luke Wood",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Kulwant Khejroliya",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Shahrukh Khan",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Prithvi Raj Yarra",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Connor Esterhuizen",
+          "role": "WK",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "KKR",
+      "name": "Kolkata Knight Riders",
+      "city": "Kolkata",
+      "colors": {
+        "primary": "#3A225D",
+        "secondary": "#B3A123",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 41.65,
+      "retentionSpend": 88.35,
+      "slotsOpen": 8,
+      "overseasSlotsOpen": 3,
+      "retained": [
+        {
+          "name": "Angkrish Raghuvanshi",
+          "role": "BAT",
+          "price": 3.0,
+          "nationality": "IND",
+          "photo": "assets/players/angkrish-raghuvanshi.jpg"
+        },
+        {
+          "name": "Manish Pandey",
+          "role": "BAT",
+          "price": 0.75,
+          "nationality": "IND",
+          "photo": "assets/players/manish-pandey.jpg"
+        },
+        {
+          "name": "Rinku Singh",
+          "role": "BAT",
+          "price": 13.0,
+          "nationality": "IND",
+          "photo": "assets/players/rinku-singh.jpg"
+        },
+        {
+          "name": "Rovman Powell",
+          "role": "BAT",
+          "price": 1.5,
+          "nationality": "WI",
+          "photo": "assets/players/rovman-powell.jpg"
+        },
+        {
+          "name": "Finn Allen",
+          "role": "WK",
+          "price": 2.0,
+          "nationality": "NZL",
+          "photo": "assets/players/finn-allen.jpg"
+        },
+        {
+          "name": "Tim Seifert",
+          "role": "WK",
+          "price": 1.5,
+          "nationality": "NZL",
+          "photo": "assets/players/tim-seifert.jpg"
+        },
+        {
+          "name": "Harshit Rana",
+          "role": "BOWL",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/harshit-rana.jpg"
+        },
+        {
+          "name": "Vaibhav Arora",
+          "role": "BOWL",
+          "price": 1.8,
+          "nationality": "IND",
+          "photo": "assets/players/vaibhav-arora.jpg"
+        },
+        {
+          "name": "Varun Chakaravarthy",
+          "role": "BOWL",
+          "price": 12.0,
+          "nationality": "IND",
+          "photo": "assets/players/varun-chakaravarthy.jpg"
+        },
+        {
+          "name": "Kartik Tyagi",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/kartik-tyagi.jpg"
+        },
+        {
+          "name": "Prashant Solanki",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/prashant-solanki.jpg"
+        },
+        {
+          "name": "Anukul Roy",
+          "role": "AR",
+          "price": 0.4,
+          "nationality": "IND",
+          "photo": "assets/players/anukul-roy.jpg"
+        },
+        {
+          "name": "Ramandeep Singh",
+          "role": "AR",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/ramandeep-singh.jpg"
+        },
+        {
+          "name": "Sunil Narine",
+          "role": "AR",
+          "price": 12.0,
+          "nationality": "WI",
+          "photo": "assets/players/sunil-narine.jpg"
+        },
+        {
+          "name": "Cameron Green",
+          "role": "AR",
+          "price": 25.2,
+          "note": "Most expensive overseas buy in IPL history at the 2026 auction",
+          "nationality": "AUS",
+          "photo": "assets/players/cameron-green.jpg"
+        },
+        {
+          "name": "Sarthak Ranjan",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/sarthak-ranjan.jpg"
+        },
+        {
+          "name": "Saurabh Dubey",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/saurabh-dubey.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Ajinkya Rahane",
+          "role": "BAT",
+          "price": null,
+          "note": "Retired"
+        },
+        {
+          "name": "Akash Deep",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Blessing Muzarabani",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Luvnith Sisodia",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Matheesha Pathirana",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Mustafizur Rahman",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Navdeep Saini",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Rachin Ravindra",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Rahul Tripathi",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Tejasvi Singh",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Umran Malik",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Daksh Kamra",
+          "role": "AR"
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "LSG",
+      "name": "Lucknow Super Giants",
+      "city": "Lucknow",
+      "colors": {
+        "primary": "#0057E2",
+        "secondary": "#A4E635",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 47.45,
+      "retentionSpend": 82.55,
+      "slotsOpen": 7,
+      "overseasSlotsOpen": 3,
+      "retained": [
+        {
+          "name": "Abdul Samad",
+          "role": "BAT",
+          "price": 4.2,
+          "nationality": "IND",
+          "photo": "assets/players/abdul-samad.jpg"
+        },
+        {
+          "name": "Shahbaz Ahmed",
+          "role": "AR",
+          "price": 2.4,
+          "nationality": "IND",
+          "photo": "assets/players/shahbaz-ahmed.jpg"
+        },
+        {
+          "name": "Nicholas Pooran",
+          "role": "WK",
+          "price": 21.0,
+          "nationality": "WI",
+          "photo": "assets/players/nicholas-pooran.jpg"
+        },
+        {
+          "name": "Mukul Choudhary",
+          "role": "WK",
+          "price": 2.6,
+          "nationality": "IND",
+          "photo": "assets/players/mukul-choudhary.jpg"
+        },
+        {
+          "name": "Akshat Raghuwanshi",
+          "role": "BAT",
+          "price": 2.2,
+          "nationality": "IND",
+          "photo": "assets/players/akshat-raghuwanshi.jpg"
+        },
+        {
+          "name": "Josh Inglis",
+          "role": "WK",
+          "price": 8.6,
+          "nationality": "AUS",
+          "photo": "assets/players/josh-inglis.jpg"
+        },
+        {
+          "name": "Akash Singh",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/akash-singh.jpg"
+        },
+        {
+          "name": "Arjun Tendulkar",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/arjun-tendulkar.jpg"
+        },
+        {
+          "name": "Digvesh Rathi",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/digvesh-rathi.jpg"
+        },
+        {
+          "name": "Mayank Yadav",
+          "role": "BOWL",
+          "price": 11.0,
+          "nationality": "IND",
+          "photo": "assets/players/mayank-yadav.jpg"
+        },
+        {
+          "name": "Mohsin Khan",
+          "role": "BOWL",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/mohsin-khan.jpg"
+        },
+        {
+          "name": "Prince Yadav",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/prince-yadav.jpg"
+        },
+        {
+          "name": "Aiden Markram",
+          "role": "BAT",
+          "price": 2.0,
+          "nationality": "RSA",
+          "photo": "assets/players/aiden-markram.jpg"
+        },
+        {
+          "name": "Ayush Badoni",
+          "role": "BAT",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/ayush-badoni.jpg"
+        },
+        {
+          "name": "Mitchell Marsh",
+          "role": "AR",
+          "price": 3.4,
+          "nationality": "AUS",
+          "photo": "assets/players/mitchell-marsh.jpg"
+        },
+        {
+          "name": "Kuldeep Yadav",
+          "role": "BOWL",
+          "price": 13.25,
+          "note": "Traded in from DC",
+          "nationality": "IND",
+          "photo": "assets/players/kuldeep-yadav.jpg"
+        },
+        {
+          "name": "Sam Curran",
+          "role": "AR",
+          "price": 2.4,
+          "note": "Traded in from RR",
+          "nationality": "ENG",
+          "photo": "assets/players/sam-curran.jpg"
+        },
+        {
+          "name": "Arshin Kulkarni",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/arshin-kulkarni.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Matthew Breetzke",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Anrich Nortje",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "George Linde",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Wanindu Hasaranga",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Naman Tiwari",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Avesh Khan",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Himmat Singh",
+          "role": "BAT"
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "MI",
+      "name": "Mumbai Indians",
+      "city": "Mumbai",
+      "colors": {
+        "primary": "#004BA0",
+        "secondary": "#D1AB3E",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 30.25,
+      "retentionSpend": 99.75,
+      "slotsOpen": 9,
+      "overseasSlotsOpen": 2,
+      "retained": [
+        {
+          "name": "Rohit Sharma",
+          "role": "BAT",
+          "price": 16.3,
+          "nationality": "IND",
+          "photo": "assets/players/rohit-sharma.jpg"
+        },
+        {
+          "name": "Ryan Rickelton",
+          "role": "WK",
+          "price": 1.0,
+          "nationality": "RSA",
+          "photo": "assets/players/ryan-rickelton.jpg"
+        },
+        {
+          "name": "Sherfane Rutherford",
+          "role": "BAT",
+          "price": 2.6,
+          "nationality": "WI",
+          "photo": "assets/players/sherfane-rutherford.jpg"
+        },
+        {
+          "name": "Suryakumar Yadav",
+          "role": "BAT",
+          "price": 16.35,
+          "nationality": "IND",
+          "photo": "assets/players/suryakumar-yadav.jpg"
+        },
+        {
+          "name": "Tilak Varma",
+          "role": "BAT",
+          "price": 8.0,
+          "nationality": "IND",
+          "photo": "assets/players/tilak-varma.jpg"
+        },
+        {
+          "name": "Quinton de Kock",
+          "role": "WK",
+          "price": 1.0,
+          "nationality": "RSA",
+          "photo": "assets/players/quinton-de-kock.jpg"
+        },
+        {
+          "name": "Ashwani Kumar",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/ashwani-kumar.jpg"
+        },
+        {
+          "name": "Jasprit Bumrah",
+          "role": "BOWL",
+          "price": 18.0,
+          "nationality": "IND",
+          "photo": "assets/players/jasprit-bumrah.jpg"
+        },
+        {
+          "name": "Raghu Sharma",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/raghu-sharma.jpg"
+        },
+        {
+          "name": "Shardul Thakur",
+          "role": "AR",
+          "price": 2.0,
+          "nationality": "IND",
+          "photo": "assets/players/shardul-thakur.jpg"
+        },
+        {
+          "name": "Corbin Bosch",
+          "role": "AR",
+          "price": 0.75,
+          "nationality": "RSA",
+          "photo": "assets/players/corbin-bosch.jpg"
+        },
+        {
+          "name": "Mitchell Santner",
+          "role": "AR",
+          "price": 2.0,
+          "nationality": "NZL",
+          "photo": "assets/players/mitchell-santner.jpg"
+        },
+        {
+          "name": "Naman Dhir",
+          "role": "AR",
+          "price": 5.25,
+          "nationality": "IND",
+          "photo": "assets/players/naman-dhir.jpg"
+        },
+        {
+          "name": "Raj Bawa",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/raj-bawa.jpg"
+        },
+        {
+          "name": "Will Jacks",
+          "role": "AR",
+          "price": 5.25,
+          "nationality": "ENG",
+          "photo": "assets/players/will-jacks.jpg"
+        },
+        {
+          "name": "Arshdeep Singh",
+          "role": "BOWL",
+          "price": 18.0,
+          "note": "Traded in from PBKS",
+          "nationality": "IND",
+          "photo": "assets/players/arshdeep-singh.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Deepak Chahar",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Trent Boult",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Robin Minz",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Allah Ghazanfar",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Atharva Ankolekar",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Keshav Maharaj",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Mohammed Izhar",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Danish Malewar",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Mayank Markande",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Mayank Rawat",
+          "role": "AR",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "PBKS",
+      "name": "Punjab Kings",
+      "city": "Mohali",
+      "colors": {
+        "primary": "#AA4545",
+        "secondary": "#ED1B24",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 18.6,
+      "retentionSpend": 111.4,
+      "slotsOpen": 6,
+      "overseasSlotsOpen": 2,
+      "retained": [
+        {
+          "name": "Harnoor Singh Pannu",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/harnoor-singh-pannu.jpg"
+        },
+        {
+          "name": "Prabhsimran Singh",
+          "role": "WK",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/prabhsimran-singh.jpg"
+        },
+        {
+          "name": "Priyansh Arya",
+          "role": "BAT",
+          "price": 3.8,
+          "nationality": "IND",
+          "photo": "assets/players/priyansh-arya.jpg"
+        },
+        {
+          "name": "Shashank Singh",
+          "role": "BAT",
+          "price": 5.5,
+          "nationality": "IND",
+          "photo": "assets/players/shashank-singh.jpg"
+        },
+        {
+          "name": "Shreyas Iyer",
+          "role": "BAT",
+          "price": 26.75,
+          "nationality": "IND",
+          "photo": "assets/players/shreyas-iyer.jpg"
+        },
+        {
+          "name": "Vishnu Vinod",
+          "role": "WK",
+          "price": 0.95,
+          "nationality": "IND",
+          "photo": "assets/players/vishnu-vinod.jpg"
+        },
+        {
+          "name": "Vyshak Vijaykumar",
+          "role": "BOWL",
+          "price": 1.8,
+          "nationality": "IND",
+          "photo": "assets/players/vyshak-vijaykumar.jpg"
+        },
+        {
+          "name": "Xavier Bartlett",
+          "role": "BOWL",
+          "price": 0.8,
+          "nationality": "AUS",
+          "photo": "assets/players/xavier-bartlett.jpg"
+        },
+        {
+          "name": "Yash Thakur",
+          "role": "BOWL",
+          "price": 1.6,
+          "nationality": "IND",
+          "photo": "assets/players/yash-thakur.jpg"
+        },
+        {
+          "name": "Yuzvendra Chahal",
+          "role": "BOWL",
+          "price": 18.0,
+          "nationality": "IND",
+          "photo": "assets/players/yuzvendra-chahal.jpg"
+        },
+        {
+          "name": "Ben Dwarshuis",
+          "role": "BOWL",
+          "price": 4.4,
+          "nationality": "AUS",
+          "photo": "assets/players/ben-dwarshuis.jpg"
+        },
+        {
+          "name": "Azmatullah Omarzai",
+          "role": "AR",
+          "price": 2.4,
+          "nationality": "AFG",
+          "photo": "assets/players/azmatullah-omarzai.jpg"
+        },
+        {
+          "name": "Harpreet Brar",
+          "role": "AR",
+          "price": 1.5,
+          "nationality": "IND",
+          "photo": "assets/players/harpreet-brar.jpg"
+        },
+        {
+          "name": "Marco Jansen",
+          "role": "AR",
+          "price": 7.0,
+          "nationality": "RSA",
+          "photo": "assets/players/marco-jansen.jpg"
+        },
+        {
+          "name": "Marcus Stoinis",
+          "role": "AR",
+          "price": 11.0,
+          "nationality": "AUS",
+          "photo": "assets/players/marcus-stoinis.jpg"
+        },
+        {
+          "name": "Musheer Khan",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/musheer-khan.jpg"
+        },
+        {
+          "name": "Suryansh Shedge",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/suryansh-shedge.jpg"
+        },
+        {
+          "name": "Cooper Connolly",
+          "role": "AR",
+          "price": 3.0,
+          "nationality": "AUS",
+          "photo": "assets/players/cooper-connolly.jpg"
+        },
+        {
+          "name": "Hardik Pandya",
+          "role": "AR",
+          "price": 18.0,
+          "note": "Traded in from MI",
+          "nationality": "IND",
+          "photo": "assets/players/hardik-pandya.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Lockie Ferguson",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Mitch Owen",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Nehal Wadhera",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Pyla Avinash",
+          "role": "BAT",
+          "price": null
+        },
+        {
+          "name": "Praveen Dubey",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Vishal Nishad",
+          "role": "BOWL",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "RR",
+      "name": "Rajasthan Royals",
+      "city": "Jaipur",
+      "colors": {
+        "primary": "#EA1A85",
+        "secondary": "#254AA5",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 27.05,
+      "retentionSpend": 102.95,
+      "slotsOpen": 6,
+      "overseasSlotsOpen": 3,
+      "retained": [
+        {
+          "name": "Dhruv Jurel",
+          "role": "WK",
+          "price": 14.0,
+          "nationality": "IND",
+          "photo": "assets/players/dhruv-jurel.jpg"
+        },
+        {
+          "name": "Lhuan-dre Pretorius",
+          "role": "WK",
+          "price": 0.3,
+          "nationality": "RSA",
+          "photo": "assets/players/lhuan-dre-pretorius.jpg"
+        },
+        {
+          "name": "Shubham Dubey",
+          "role": "BAT",
+          "price": 0.8,
+          "nationality": "IND",
+          "photo": "assets/players/shubham-dubey.jpg"
+        },
+        {
+          "name": "Vaibhav Suryavanshi",
+          "role": "BAT",
+          "price": 1.1,
+          "nationality": "IND",
+          "photo": "assets/players/vaibhav-suryavanshi.jpg"
+        },
+        {
+          "name": "Dasun Shanaka",
+          "role": "AR",
+          "price": 2.0,
+          "nationality": "SRL",
+          "photo": "assets/players/dasun-shanaka.jpg"
+        },
+        {
+          "name": "Sushant Mishra",
+          "role": "BOWL",
+          "price": 0.9,
+          "nationality": "IND",
+          "photo": "assets/players/sushant-mishra.jpg"
+        },
+        {
+          "name": "Aman Rao",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/aman-rao.jpg"
+        },
+        {
+          "name": "Jofra Archer",
+          "role": "BOWL",
+          "price": 12.5,
+          "nationality": "ENG",
+          "photo": "assets/players/jofra-archer.jpg"
+        },
+        {
+          "name": "Nandre Burger",
+          "role": "BOWL",
+          "price": 3.5,
+          "nationality": "RSA",
+          "photo": "assets/players/nandre-burger.jpg"
+        },
+        {
+          "name": "Sandeep Sharma",
+          "role": "BOWL",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": "assets/players/sandeep-sharma.jpg"
+        },
+        {
+          "name": "Ravi Bishnoi",
+          "role": "BOWL",
+          "price": 7.2,
+          "nationality": "IND",
+          "photo": "assets/players/ravi-bishnoi.jpg"
+        },
+        {
+          "name": "Yash Raj Punja",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/yash-raj-punja.jpg"
+        },
+        {
+          "name": "Brijesh Sharma",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/brijesh-sharma.jpg"
+        },
+        {
+          "name": "Donovan Ferreira",
+          "role": "AR",
+          "price": 1.0,
+          "nationality": "RSA",
+          "photo": "assets/players/donovan-ferreira.jpg"
+        },
+        {
+          "name": "Ravindra Jadeja",
+          "role": "AR",
+          "price": 14.0,
+          "nationality": "IND",
+          "photo": "assets/players/ravindra-jadeja.jpg"
+        },
+        {
+          "name": "Riyan Parag",
+          "role": "AR",
+          "price": 14.0,
+          "nationality": "IND",
+          "photo": "assets/players/riyan-parag.jpg"
+        },
+        {
+          "name": "Mohammed Shami",
+          "role": "BOWL",
+          "price": 8.0,
+          "nationality": "IND",
+          "photo": "assets/players/mohammed-shami.jpg"
+        },
+        {
+          "name": "Manimaran Siddharth",
+          "role": "BOWL",
+          "price": 0.75,
+          "note": "Traded in from LSG",
+          "nationality": "IND",
+          "photo": "assets/players/manimaran-siddharth.jpg"
+        },
+        {
+          "name": "Yashasvi Jaiswal",
+          "role": "BAT",
+          "price": 18.0,
+          "nationality": "IND",
+          "photo": "assets/players/yashasvi-jaiswal.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Adam Milne",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Kwena Maphaka",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Tushar Deshpande",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Kuldeep Sen",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Yudhvir Singh",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Vignesh Puthur",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Ravi Singh",
+          "role": "WK",
+          "price": null
+        },
+        {
+          "name": "Shimron Hetmyer",
+          "role": "BAT",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "city": "Bengaluru",
+      "colors": {
+        "primary": "#EC1C24",
+        "secondary": "#000000",
+        "text": "#FFFFFF"
+      },
+      "purseStart": 14.15,
+      "retentionSpend": 115.85,
+      "slotsOpen": 5,
+      "overseasSlotsOpen": 1,
+      "retained": [
+        {
+          "name": "Devdutt Padikkal",
+          "role": "BAT",
+          "price": 2.0,
+          "nationality": "IND",
+          "photo": "assets/players/devdutt-padikkal.jpg"
+        },
+        {
+          "name": "Jitesh Sharma",
+          "role": "WK",
+          "price": 11.0,
+          "nationality": "IND",
+          "photo": "assets/players/jitesh-sharma.jpg"
+        },
+        {
+          "name": "Phil Salt",
+          "role": "WK",
+          "price": 11.5,
+          "nationality": "ENG",
+          "photo": "assets/players/phil-salt.jpg"
+        },
+        {
+          "name": "Rajat Patidar",
+          "role": "BAT",
+          "price": 11.0,
+          "nationality": "IND",
+          "photo": "assets/players/rajat-patidar.jpg"
+        },
+        {
+          "name": "Tim David",
+          "role": "BAT",
+          "price": 3.0,
+          "nationality": "AUS",
+          "photo": "assets/players/tim-david.jpg"
+        },
+        {
+          "name": "Virat Kohli",
+          "role": "BAT",
+          "price": 21.0,
+          "nationality": "IND",
+          "photo": "assets/players/virat-kohli.jpg"
+        },
+        {
+          "name": "Jordan Cox",
+          "role": "WK",
+          "price": 0.75,
+          "nationality": "ENG",
+          "photo": "assets/players/jordan-cox.jpg"
+        },
+        {
+          "name": "Abhinandan Singh",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/abhinandan-singh.jpg"
+        },
+        {
+          "name": "Bhuvneshwar Kumar",
+          "role": "BOWL",
+          "price": 10.75,
+          "nationality": "IND",
+          "photo": "assets/players/bhuvneshwar-kumar.jpg"
+        },
+        {
+          "name": "Josh Hazlewood",
+          "role": "BOWL",
+          "price": 12.5,
+          "nationality": "AUS",
+          "photo": "assets/players/josh-hazlewood.jpg"
+        },
+        {
+          "name": "Nuwan Thushara",
+          "role": "BOWL",
+          "price": 1.6,
+          "nationality": "SRL",
+          "photo": "assets/players/nuwan-thushara.jpg"
+        },
+        {
+          "name": "Rasikh Dar",
+          "role": "BOWL",
+          "price": 6.0,
+          "nationality": "IND",
+          "photo": "assets/players/rasikh-dar.jpg"
+        },
+        {
+          "name": "Suyash Sharma",
+          "role": "BOWL",
+          "price": 2.6,
+          "nationality": "IND",
+          "photo": "assets/players/suyash-sharma.jpg"
+        },
+        {
+          "name": "Yash Dayal",
+          "role": "BOWL",
+          "price": 5.0,
+          "nationality": "IND",
+          "photo": "assets/players/yash-dayal.jpg"
+        },
+        {
+          "name": "Jacob Duffy",
+          "role": "BOWL",
+          "price": 2.0,
+          "nationality": "NZL",
+          "photo": "assets/players/jacob-duffy.jpg"
+        },
+        {
+          "name": "Vicky Ostwal",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/vicky-ostwal.jpg"
+        },
+        {
+          "name": "Krunal Pandya",
+          "role": "AR",
+          "price": 5.75,
+          "nationality": "IND",
+          "photo": "assets/players/krunal-pandya.jpg"
+        },
+        {
+          "name": "Romario Shepherd",
+          "role": "AR",
+          "price": 1.5,
+          "nationality": "WI",
+          "photo": "assets/players/romario-shepherd.jpg"
+        },
+        {
+          "name": "Venkatesh Iyer",
+          "role": "AR",
+          "price": 7.0,
+          "nationality": "IND",
+          "photo": "assets/players/venkatesh-iyer.jpg"
+        },
+        {
+          "name": "Kanishk Chouhan",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/kanishk-chouhan.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Jacob Bethell",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Mangesh Yadav",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Swapnil Singh",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Richard Gleeson",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Satwik Deswal",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Vihaan Malhotra",
+          "role": "AR",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    },
+    {
+      "code": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "city": "Hyderabad",
+      "colors": {
+        "primary": "#FF822A",
+        "secondary": "#000000",
+        "text": "#111111"
+      },
+      "purseStart": 40.15,
+      "retentionSpend": 89.85,
+      "slotsOpen": 7,
+      "overseasSlotsOpen": 3,
+      "retained": [
+        {
+          "name": "Aniket Verma",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/aniket-verma.jpg"
+        },
+        {
+          "name": "Heinrich Klaasen",
+          "role": "WK",
+          "price": 23.0,
+          "nationality": "RSA",
+          "photo": "assets/players/heinrich-klaasen.jpg"
+        },
+        {
+          "name": "Ishan Kishan",
+          "role": "WK",
+          "price": 11.25,
+          "nationality": "IND",
+          "photo": "assets/players/ishan-kishan.jpg"
+        },
+        {
+          "name": "Smaran Ravichandran",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/smaran-ravichandran.jpg"
+        },
+        {
+          "name": "Salil Arora",
+          "role": "WK",
+          "price": 1.5,
+          "nationality": "IND",
+          "photo": "assets/players/salil-arora.jpg"
+        },
+        {
+          "name": "Brydon Carse",
+          "role": "AR",
+          "price": 1.0,
+          "nationality": "ENG",
+          "photo": "assets/players/brydon-carse.jpg"
+        },
+        {
+          "name": "Eshan Malinga",
+          "role": "BOWL",
+          "price": 1.2,
+          "nationality": "SRL",
+          "photo": "assets/players/eshan-malinga.jpg"
+        },
+        {
+          "name": "Pat Cummins",
+          "role": "BOWL",
+          "price": 18.0,
+          "nationality": "AUS",
+          "photo": "assets/players/pat-cummins.jpg"
+        },
+        {
+          "name": "Sakib Hussain",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/sakib-hussain.jpg"
+        },
+        {
+          "name": "Praful Hinge",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/praful-hinge.jpg"
+        },
+        {
+          "name": "Abhishek Sharma",
+          "role": "AR",
+          "price": 14.0,
+          "nationality": "IND",
+          "photo": "assets/players/abhishek-sharma.jpg"
+        },
+        {
+          "name": "Harsh Dubey",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/harsh-dubey.jpg"
+        },
+        {
+          "name": "Nitish Kumar Reddy",
+          "role": "AR",
+          "price": 6.0,
+          "nationality": "IND",
+          "photo": "assets/players/nitish-kumar-reddy.jpg"
+        },
+        {
+          "name": "Shivang Kumar",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/shivang-kumar.jpg"
+        },
+        {
+          "name": "Krains Fuletra",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": "assets/players/krains-fuletra.jpg"
+        },
+        {
+          "name": "Khaleel Ahmed",
+          "role": "BOWL",
+          "price": 4.8,
+          "nationality": "IND",
+          "photo": "assets/players/khaleel-ahmed.jpg"
+        },
+        {
+          "name": "T Natarajan",
+          "role": "BOWL",
+          "price": 5.0,
+          "note": "Traded in from DC",
+          "nationality": "IND",
+          "photo": "assets/players/t-natarajan.jpg"
+        },
+        {
+          "name": "Nathan Ellis",
+          "role": "BOWL",
+          "price": 2.0,
+          "note": "Traded in from CSK",
+          "nationality": "AUS",
+          "photo": "assets/players/nathan-ellis.jpg"
+        }
+      ],
+      "released": [
+        {
+          "name": "Travis Head",
+          "role": "BAT",
+          "price": null,
+          "note": "Released after opting to skip the season for workload management"
+        },
+        {
+          "name": "Kamindu Mendis",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Jaydev Unadkat",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "D Madushanka",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Onkar Tarmale",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Amit Kumar",
+          "role": "AR",
+          "price": null
+        },
+        {
+          "name": "Shivam Mavi",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "Gerald Coetzee",
+          "role": "BOWL",
+          "price": null
+        },
+        {
+          "name": "David Payne",
+          "role": "BOWL",
+          "price": null
+        }
+      ],
+      "bought": [],
+      "replacements": []
+    }
   ]
- },
- "teams": [
-  {
-   "code": "CSK",
-   "name": "Chennai Super Kings",
-   "city": "Chennai",
-   "colors": {
-    "primary": "#FDB913",
-    "secondary": "#1D3A8F",
-    "text": "#111111"
-   },
-   "purseStart": 28.05,
-   "retentionSpend": 101.95,
-   "slotsOpen": 6,
-   "overseasSlotsOpen": 2,
-   "retained": [
-    {
-     "name": "Sanju Samson",
-     "role": "WK",
-     "price": 18.0,
-     "note": "Traded in from RR ahead of the 2026 season",
-     "nationality": "IND"
-    },
-    {
-     "name": "Ruturaj Gaikwad",
-     "role": "BAT",
-     "price": 18.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Ayush Mhatre",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Dewald Brevis",
-     "role": "BAT",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Urvil Patel",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Kartik Sharma",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Sarfaraz Khan",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Anshul Kamboj",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Gurjapneet Singh",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mukesh Choudhary",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Noor Ahmad",
-     "role": "BOWL",
-     "price": 10.0,
-     "nationality": "AFG"
-    },
-    {
-     "name": "Rahul Chahar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jamie Overton",
-     "role": "AR",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Ramakrishna Ghosh",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shivam Dube",
-     "role": "AR",
-     "price": 12.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shreyas Gopal",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Akeal Hosein",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "WI"
-    },
-    {
-     "name": "Liam Livingstone",
-     "role": "AR",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Jack Edwards",
-     "role": "AR",
-     "price": null,
-     "note": "Traded in from SRH",
-     "nationality": "AUS"
-    }
-   ],
-   "released": [
-    {
-     "name": "Matthew Short",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Matt Henry",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Zak Foulkes",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Prashant Veer",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Aman Khan",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Kuldip Yadav",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Akash Madhwal",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Dian Forrester",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Macneil Noronha",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "MS Dhoni",
-     "role": "WK",
-     "price": null,
-     "note": "Retired; stays on as CSK team mentor"
-    },
-    {
-     "name": "Spencer Johnson",
-     "role": "BOWL",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "DC",
-   "name": "Delhi Capitals",
-   "city": "Delhi",
-   "colors": {
-    "primary": "#17479E",
-    "secondary": "#EF1C24",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 39.5,
-   "retentionSpend": 90.5,
-   "slotsOpen": 9,
-   "overseasSlotsOpen": 4,
-   "retained": [
-    {
-     "name": "Ashutosh Sharma",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "KL Rahul",
-     "role": "WK",
-     "price": 14.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Sameer Rizvi",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Tristan Stubbs",
-     "role": "BAT",
-     "price": 10.0,
-     "nationality": "RSA"
-    },
-    {
-     "name": "David Miller",
-     "role": "BAT",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Kyle Jamieson",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Lungi Ngidi",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Prithvi Shaw",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mukesh Kumar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Tripurana Vijay",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Auqib Nabi",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Axar Patel",
-     "role": "AR",
-     "price": 16.5,
-     "nationality": "IND"
-    },
-    {
-     "name": "Madhav Tiwari",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Vipraj Nigam",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Rishabh Pant",
-     "role": "WK",
-     "price": 27.0,
-     "note": "Traded in from LSG; price is his last contracted salary",
-     "nationality": "IND"
-    },
-    {
-     "name": "Zeeshan Ansari",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from SRH",
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Nitish Rana",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Abishek Porel",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Pathum Nissanka",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Ben Duckett",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Karun Nair",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Sahil Parakh",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Dushmantha Chameera",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Rehan Ahmed",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Mitchell Starc",
-     "role": "BOWL",
-     "price": null,
-     "note": "Released after opting to skip the season for workload management"
-    },
-    {
-     "name": "Ajay Mandal",
-     "role": "AR",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "GT",
-   "name": "Gujarat Titans",
-   "city": "Ahmedabad",
-   "colors": {
-    "primary": "#B8860B",
-    "secondary": "#1C1C1C",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 8.75,
-   "retentionSpend": 121.25,
-   "slotsOpen": 3,
-   "overseasSlotsOpen": 2,
-   "retained": [
-    {
-     "name": "Anuj Rawat",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jos Buttler",
-     "role": "WK",
-     "price": 15.75,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Kumar Kushagra",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Sai Sudharsan",
-     "role": "BAT",
-     "price": 8.5,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shubman Gill",
-     "role": "BAT",
-     "price": 16.5,
-     "nationality": "IND"
-    },
-    {
-     "name": "Tom Banton",
-     "role": "WK",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Gurnoor Brar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Kagiso Rabada",
-     "role": "BOWL",
-     "price": 10.75,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Mohammed Siraj",
-     "role": "BOWL",
-     "price": 12.25,
-     "nationality": "IND"
-    },
-    {
-     "name": "Arshad Khan",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Prasidh Krishna",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Sai Kishore",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Rashid Khan",
-     "role": "AR",
-     "price": 18.0,
-     "nationality": "AFG"
-    },
-    {
-     "name": "Ashok Sharma",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Glenn Phillips",
-     "role": "AR",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Jayant Yadav",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Manav Suthar",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Nishant Sindhu",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Rahul Tewatia",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Washington Sundar",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jason Holder",
-     "role": "AR",
-     "price": null,
-     "nationality": "WI"
-    },
-    {
-     "name": "Harshal Patel",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from SRH",
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Ishant Sharma",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Luke Wood",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Kulwant Khejroliya",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Shahrukh Khan",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Prithvi Raj Yarra",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Connor Esterhuizen",
-     "role": "WK",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "KKR",
-   "name": "Kolkata Knight Riders",
-   "city": "Kolkata",
-   "colors": {
-    "primary": "#3A225D",
-    "secondary": "#B3A123",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 41.65,
-   "retentionSpend": 88.35,
-   "slotsOpen": 8,
-   "overseasSlotsOpen": 3,
-   "retained": [
-    {
-     "name": "Angkrish Raghuvanshi",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Manish Pandey",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Rinku Singh",
-     "role": "BAT",
-     "price": 13.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Rovman Powell",
-     "role": "BAT",
-     "price": null,
-     "nationality": "WI"
-    },
-    {
-     "name": "Finn Allen",
-     "role": "WK",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Tim Seifert",
-     "role": "WK",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Harshit Rana",
-     "role": "BOWL",
-     "price": 4.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Vaibhav Arora",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Varun Chakaravarthy",
-     "role": "BOWL",
-     "price": 12.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Kartik Tyagi",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Prashant Solanki",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Anukul Roy",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Ramandeep Singh",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Sunil Narine",
-     "role": "AR",
-     "price": 12.0,
-     "nationality": "WI"
-    },
-    {
-     "name": "Cameron Green",
-     "role": "AR",
-     "price": 25.2,
-     "note": "Most expensive overseas buy in IPL history at the 2026 auction",
-     "nationality": "AUS"
-    },
-    {
-     "name": "Sarthak Ranjan",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Daksh Kamra",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Ajinkya Rahane",
-     "role": "BAT",
-     "price": null,
-     "note": "Retired"
-    },
-    {
-     "name": "Akash Deep",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Blessing Muzarabani",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Luvnith Sisodia",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Matheesha Pathirana",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Mustafizur Rahman",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Navdeep Saini",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Rachin Ravindra",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Rahul Tripathi",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Tejasvi Singh",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Umran Malik",
-     "role": "BOWL",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "LSG",
-   "name": "Lucknow Super Giants",
-   "city": "Lucknow",
-   "colors": {
-    "primary": "#0057E2",
-    "secondary": "#A4E635",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 47.45,
-   "retentionSpend": 82.55,
-   "slotsOpen": 7,
-   "overseasSlotsOpen": 3,
-   "retained": [
-    {
-     "name": "Abdul Samad",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Himmat Singh",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shahbaz Ahmed",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Nicholas Pooran",
-     "role": "WK",
-     "price": 21.0,
-     "nationality": "WI"
-    },
-    {
-     "name": "Mukul Choudhary",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Akshat Raghuwanshi",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Josh Inglis",
-     "role": "WK",
-     "price": null,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Akash Singh",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Arjun Tendulkar",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Digvesh Rathi",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mayank Yadav",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mohsin Khan",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Prince Yadav",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Aiden Markram",
-     "role": "BAT",
-     "price": 2.0,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Ayush Badoni",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mitchell Marsh",
-     "role": "AR",
-     "price": 3.4,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Kuldeep Yadav",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from DC",
-     "nationality": "IND"
-    },
-    {
-     "name": "Sam Curran",
-     "role": "AR",
-     "price": null,
-     "note": "Traded in from RR",
-     "nationality": "ENG"
-    }
-   ],
-   "released": [
-    {
-     "name": "Matthew Breetzke",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Anrich Nortje",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "George Linde",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Wanindu Hasaranga",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Naman Tiwari",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Arshin Kulkarni",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Avesh Khan",
-     "role": "BOWL",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "MI",
-   "name": "Mumbai Indians",
-   "city": "Mumbai",
-   "colors": {
-    "primary": "#004BA0",
-    "secondary": "#D1AB3E",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 30.25,
-   "retentionSpend": 99.75,
-   "slotsOpen": 9,
-   "overseasSlotsOpen": 2,
-   "retained": [
-    {
-     "name": "Rohit Sharma",
-     "role": "BAT",
-     "price": 16.3,
-     "nationality": "IND"
-    },
-    {
-     "name": "Ryan Rickelton",
-     "role": "WK",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Sherfane Rutherford",
-     "role": "BAT",
-     "price": null,
-     "nationality": "WI"
-    },
-    {
-     "name": "Suryakumar Yadav",
-     "role": "BAT",
-     "price": 16.35,
-     "nationality": "IND"
-    },
-    {
-     "name": "Tilak Varma",
-     "role": "BAT",
-     "price": 8.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Quinton de Kock",
-     "role": "WK",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Ashwani Kumar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jasprit Bumrah",
-     "role": "BOWL",
-     "price": 18.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Raghu Sharma",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shardul Thakur",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Corbin Bosch",
-     "role": "AR",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Mitchell Santner",
-     "role": "AR",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Naman Dhir",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Raj Bawa",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Will Jacks",
-     "role": "AR",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Arshdeep Singh",
-     "role": "BOWL",
-     "price": 18.0,
-     "note": "Traded in from PBKS",
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Deepak Chahar",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Trent Boult",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Robin Minz",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Allah Ghazanfar",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Atharva Ankolekar",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Keshav Maharaj",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Mohammed Izhar",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Danish Malewar",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Mayank Markande",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Mayank Rawat",
-     "role": "AR",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "PBKS",
-   "name": "Punjab Kings",
-   "city": "Mohali",
-   "colors": {
-    "primary": "#AA4545",
-    "secondary": "#ED1B24",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 18.6,
-   "retentionSpend": 111.4,
-   "slotsOpen": 6,
-   "overseasSlotsOpen": 2,
-   "retained": [
-    {
-     "name": "Harnoor Singh Pannu",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Prabhsimran Singh",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Priyansh Arya",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shashank Singh",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shreyas Iyer",
-     "role": "BAT",
-     "price": 26.75,
-     "nationality": "IND"
-    },
-    {
-     "name": "Vishnu Vinod",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Vyshak Vijaykumar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Xavier Bartlett",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Yash Thakur",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Yuzvendra Chahal",
-     "role": "BOWL",
-     "price": 18.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Ben Dwarshuis",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Azmatullah Omarzai",
-     "role": "AR",
-     "price": null,
-     "nationality": "AFG"
-    },
-    {
-     "name": "Harpreet Brar",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Marco Jansen",
-     "role": "AR",
-     "price": 7.0,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Marcus Stoinis",
-     "role": "AR",
-     "price": 11.0,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Musheer Khan",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Suryansh Shedge",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Cooper Connolly",
-     "role": "AR",
-     "price": null,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Hardik Pandya",
-     "role": "AR",
-     "price": null,
-     "note": "Traded in from MI",
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Lockie Ferguson",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Mitch Owen",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Nehal Wadhera",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Pyla Avinash",
-     "role": "BAT",
-     "price": null
-    },
-    {
-     "name": "Praveen Dubey",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Vishal Nishad",
-     "role": "BOWL",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "RR",
-   "name": "Rajasthan Royals",
-   "city": "Jaipur",
-   "colors": {
-    "primary": "#EA1A85",
-    "secondary": "#254AA5",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 27.05,
-   "retentionSpend": 102.95,
-   "slotsOpen": 6,
-   "overseasSlotsOpen": 3,
-   "retained": [
-    {
-     "name": "Dhruv Jurel",
-     "role": "WK",
-     "price": 14.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Lhuan-dre Pretorius",
-     "role": "WK",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Shubham Dubey",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Vaibhav Suryavanshi",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Dasun Shanaka",
-     "role": "AR",
-     "price": null,
-     "nationality": "SRL"
-    },
-    {
-     "name": "Sushant Mishra",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Aman Rao",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jofra Archer",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Nandre Burger",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Sandeep Sharma",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Ravi Bishnoi",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Yash Raj Punja",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Brijesh Sharma",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Donovan Ferreira",
-     "role": "AR",
-     "price": null,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Ravindra Jadeja",
-     "role": "AR",
-     "price": 18.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Riyan Parag",
-     "role": "AR",
-     "price": 14.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Mohammed Shami",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Manimaran Siddharth",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from LSG",
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Adam Milne",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Kwena Maphaka",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Tushar Deshpande",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Kuldeep Sen",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Yudhvir Singh",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Vignesh Puthur",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Ravi Singh",
-     "role": "WK",
-     "price": null
-    },
-    {
-     "name": "Shimron Hetmyer",
-     "role": "BAT",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "RCB",
-   "name": "Royal Challengers Bengaluru",
-   "city": "Bengaluru",
-   "colors": {
-    "primary": "#EC1C24",
-    "secondary": "#000000",
-    "text": "#FFFFFF"
-   },
-   "purseStart": 14.15,
-   "retentionSpend": 115.85,
-   "slotsOpen": 5,
-   "overseasSlotsOpen": 1,
-   "retained": [
-    {
-     "name": "Devdutt Padikkal",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jitesh Sharma",
-     "role": "WK",
-     "price": 11.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Phil Salt",
-     "role": "WK",
-     "price": 11.5,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Rajat Patidar",
-     "role": "BAT",
-     "price": 11.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Tim David",
-     "role": "BAT",
-     "price": null,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Virat Kohli",
-     "role": "BAT",
-     "price": 21.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jordan Cox",
-     "role": "WK",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Abhinandan Singh",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Bhuvneshwar Kumar",
-     "role": "BOWL",
-     "price": 10.75,
-     "nationality": "IND"
-    },
-    {
-     "name": "Josh Hazlewood",
-     "role": "BOWL",
-     "price": 12.5,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Nuwan Thushara",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "SRL"
-    },
-    {
-     "name": "Rasikh Dar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Suyash Sharma",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Yash Dayal",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Jacob Duffy",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "NZL"
-    },
-    {
-     "name": "Vicky Ostwal",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Krunal Pandya",
-     "role": "AR",
-     "price": 5.75,
-     "nationality": "IND"
-    },
-    {
-     "name": "Romario Shepherd",
-     "role": "AR",
-     "price": null,
-     "nationality": "WI"
-    },
-    {
-     "name": "Venkatesh Iyer",
-     "role": "AR",
-     "price": 7.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Kanishk Chouhan",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    }
-   ],
-   "released": [
-    {
-     "name": "Jacob Bethell",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Mangesh Yadav",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Swapnil Singh",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Richard Gleeson",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Satwik Deswal",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Vihaan Malhotra",
-     "role": "AR",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  },
-  {
-   "code": "SRH",
-   "name": "Sunrisers Hyderabad",
-   "city": "Hyderabad",
-   "colors": {
-    "primary": "#FF822A",
-    "secondary": "#000000",
-    "text": "#111111"
-   },
-   "purseStart": 40.15,
-   "retentionSpend": 89.85,
-   "slotsOpen": 7,
-   "overseasSlotsOpen": 3,
-   "retained": [
-    {
-     "name": "Aniket Verma",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Heinrich Klaasen",
-     "role": "WK",
-     "price": 23.0,
-     "nationality": "RSA"
-    },
-    {
-     "name": "Ishan Kishan",
-     "role": "WK",
-     "price": 11.25,
-     "nationality": "IND"
-    },
-    {
-     "name": "Smaran Ravichandran",
-     "role": "BAT",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Salil Arora",
-     "role": "WK",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Brydon Carse",
-     "role": "AR",
-     "price": null,
-     "nationality": "ENG"
-    },
-    {
-     "name": "Eshan Malinga",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "SRL"
-    },
-    {
-     "name": "Pat Cummins",
-     "role": "BOWL",
-     "price": 18.0,
-     "nationality": "AUS"
-    },
-    {
-     "name": "Sakib Hassan",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Praful Hinge",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Abhishek Kumar",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Harsh Dubey",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Nitish Kumar Reddy",
-     "role": "AR",
-     "price": 6.0,
-     "nationality": "IND"
-    },
-    {
-     "name": "Shivang Kumar",
-     "role": "AR",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Krains Fuletra",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "Khaleel Ahmed",
-     "role": "BOWL",
-     "price": null,
-     "nationality": "IND"
-    },
-    {
-     "name": "T Natarajan",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from DC",
-     "nationality": "IND"
-    },
-    {
-     "name": "Nathan Ellis",
-     "role": "BOWL",
-     "price": null,
-     "note": "Traded in from CSK",
-     "nationality": "AUS"
-    }
-   ],
-   "released": [
-    {
-     "name": "Travis Head",
-     "role": "BAT",
-     "price": null,
-     "note": "Released after opting to skip the season for workload management"
-    },
-    {
-     "name": "Kamindu Mendis",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Jaydev Unadkat",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "D Madushanka",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Onkar Tarmale",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Amit Kumar",
-     "role": "AR",
-     "price": null
-    },
-    {
-     "name": "Shivam Mavi",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "Gerald Coetzee",
-     "role": "BOWL",
-     "price": null
-    },
-    {
-     "name": "David Payne",
-     "role": "BOWL",
-     "price": null
-    }
-   ],
-   "bought": [],
-   "replacements": []
-  }
- ]
 }
