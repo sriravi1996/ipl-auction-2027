@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPL 2027 Player Auction: Live Tracker</title>
+<style>
+  :root{
+    --bg:#0b1020; --panel:#141b33; --panel2:#1a2342; --line:#2a3560;
+    --text:#eef1ff; --muted:#9aa5c9; --accent:#ffb020; --green:#2fbf71; --red:#ff5a6e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+  header{padding:22px 18px 10px;max-width:1180px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:30px;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:14px;line-height:1.5}
+  .live{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:12px;
+    padding:3px 9px;border-radius:999px;margin-right:8px;vertical-align:2px;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+  .stat b{display:block;font-size:20px}
+  .stat span{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+  nav.tabs{position:sticky;top:0;background:rgba(11,16,32,.96);z-index:5;border-bottom:1px solid var(--line)}
+  .tabs-in{max-width:1180px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 12px}
+  .tab{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;
+    padding:8px 15px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+  .tab.active{background:var(--accent);color:#111;border-color:var(--accent)}
+  .tab .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+  main{max-width:1180px;margin:0 auto;padding:18px 14px 60px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card h2{margin:0 0 4px;font-size:18px}
+  .card h3{margin:18px 0 8px;font-size:15px;color:var(--accent)}
+  .card .hint{color:var(--muted);font-size:12.5px;margin:0 0 10px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .bar-row{display:grid;grid-template-columns:52px 1fr 86px;gap:10px;align-items:center;margin:7px 0;font-size:13.5px}
+  .bar-track{background:var(--panel2);border-radius:6px;height:20px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:6px}
+  .bar-val{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+  .teamhead{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .teamhead .badge{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:20px;flex:0 0 auto}
+  .money{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .money .stat{min-width:120px}
+  .players{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+  .pcard{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+  .pcard img,.avatar{width:74px;height:74px;border-radius:50%;object-fit:cover;margin:2px auto 8px;display:flex;
+    align-items:center;justify-content:center;font-weight:800;font-size:24px}
+  .pcard .nm{font-weight:700;font-size:14.5px;line-height:1.25}
+  .pcard .role{display:inline-block;margin-top:5px;font-size:11px;font-weight:700;letter-spacing:.5px;
+    padding:2px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--accent);text-transform:uppercase}
+  .pcard .pr{margin-top:6px;font-size:15px;font-weight:700;color:var(--green)}
+  .pcard .nt{margin-top:4px;font-size:11.5px;color:var(--muted);line-height:1.35}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px}
+  .chip small{color:var(--muted)}
+  .feed-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+  .feed-item img,.feed-item .avatar{width:46px;height:46px;font-size:16px;margin:0}
+  .feed-item .who{flex:1}
+  .feed-item .who b{font-size:15px}
+  .feed-item .who div{color:var(--muted);font-size:12.5px}
+  .feed-item .amt{font-weight:800;color:var(--green);font-size:16px;white-space:nowrap}
+  .empty{color:var(--muted);font-size:14px;padding:12px;border:1px dashed var(--line);border-radius:10px;line-height:1.55}
+  .donut-wrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .legend{font-size:13px;line-height:1.9}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+  footer{max-width:1180px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:12.5px;line-height:1.6}
+  .updated{color:var(--muted);font-size:12.5px;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="live">LIVE</span>IPL 2027 Player Auction</h1>
+  <div class="sub" id="metaLine">Loading auction data...</div>
+  <div class="stats" id="leagueStats"></div>
+  <div class="updated" id="updatedLine"></div>
+</header>
+
+<nav class="tabs"><div class="tabs-in" id="tabs"></div></nav>
+
+<main id="main"></main>
+
+<footer>
+  <div id="sources"></div>
+  <div>Prices are in INR crore. Bought data updates live during the auction; refresh this page for the latest sales.
+  Photos show only where a verified image is available; other players use an initials placeholder so nobody is pictured by mistake.</div>
+</footer>
+
+<script>
+const ROLE_LABEL = {BAT:"Batter", BOWL:"Bowler", AR:"All-rounder", WK:"Wicketkeeper"};
+const ROLE_COLORS = {BAT:"#ffb020", BOWL:"#4da3ff", AR:"#2fbf71", WK:"#c77dff"};
+const money = n => (n === null || n === undefined) ? "n/a" : "₹" + (Math.round(n * 100) / 100).toString() + " cr";
+let DATA = null, activeTab = "overview";
+
+function initials(name){ return name.split(/\s+/).map(w => w[0]).slice(0,2).join("").toUpperCase(); }
+function spent(t){ return t.bought.reduce((s,p) => s + (p.price || 0), 0); }
+function remaining(t){ return Math.round((t.purseStart - spent(t)) * 100) / 100; }
+function squad(t){ return t.retained.concat(t.bought); }
+function overseasCount(t){ return squad(t).filter(p => p.nationality && p.nationality !== "IND").length; }
+function allBuys(){
+  const out = [];
+  DATA.teams.forEach(t => t.bought.forEach(p => out.push({team:t, p})));
+  return out;
+}
+function esc(s){ const d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+
+function barChart(el, rows, maxVal, colorFn, fmt){
+  el.innerHTML = rows.map(r =>
+    `<div class="bar-row"><div><b>${esc(r.label)}</b></div>
+     <div class="bar-track"><div class="bar-fill" style="width:${maxVal ? (r.value / maxVal * 100) : 0}%;background:${colorFn(r)}"></div></div>
+     <div class="bar-val">${fmt(r.value)}</div></div>`).join("");
+}
+
+function donut(el, counts, size){
+  const total = Object.values(counts).reduce((a,b) => a+b, 0) || 1;
+  const R = 52, C = 2 * Math.PI * R; let off = 0, segs = "";
+  for (const [role, n] of Object.entries(counts)){
+    if (!n) continue;
+    const frac = n / total;
+    segs += `<circle r="${R}" cx="70" cy="70" fill="none" stroke="${ROLE_COLORS[role]}" stroke-width="22"
+      stroke-dasharray="${(frac * C).toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${(-off * C).toFixed(1)}"
+      transform="rotate(-90 70 70)"/>`;
+    off += frac;
+  }
+  const legend = Object.entries(counts).filter(([,n]) => n > 0)
+    .map(([role,n]) => `<div><i style="background:${ROLE_COLORS[role]}"></i>${ROLE_LABEL[role]}: <b>${n}</b></div>`).join("");
+  el.innerHTML = `<div class="donut-wrap"><svg width="${size}" height="${size}" viewBox="0 0 140 140">${segs}
+    <text x="70" y="66" text-anchor="middle" fill="#eef1ff" font-size="20" font-weight="800">${total}</text>
+    <text x="70" y="84" text-anchor="middle" fill="#9aa5c9" font-size="10">PLAYERS</text></svg>
+    <div class="legend">${legend}</div></div>`;
+}
+
+function roleCounts(players){
+  const c = {BAT:0, BOWL:0, AR:0, WK:0};
+  players.forEach(p => { if (c[p.role] !== undefined) c[p.role]++; });
+  return c;
+}
+
+function playerCard(p, team, showPrice){
+  const photo = p.photo
+    ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" onerror="this.outerHTML='<div class=\\'avatar\\' style=\\'background:${team.colors.primary};color:${team.colors.text}\\'>${initials(p.name)}</div>'">`
+    : `<div class="avatar" style="background:${team.colors.primary};color:${team.colors.text}">${initials(p.name)}</div>`;
+  return `<div class="pcard">${photo}<div class="nm">${esc(p.name)}</div>
+    <span class="role">${ROLE_LABEL[p.role] || esc(p.role)}</span>
+    ${showPrice && p.price ? `<div class="pr">${money(p.price)}</div>` : ""}
+    ${p.note ? `<div class="nt">${esc(p.note)}</div>` : ""}</div>`;
+}
+
+function renderTabs(){
+  const tabs = [{code:"overview", name:"Overview"}].concat(DATA.teams);
+  document.getElementById("tabs").innerHTML = tabs.map(t =>
+    t.code === "overview"
+      ? `<button class="tab ${activeTab === "overview" ? "active" : ""}" data-tab="overview">League Overview</button>`
+      : `<button class="tab ${activeTab === t.code ? "active" : ""}" data-tab="${t.code}">
+           <span class="dot" style="background:${t.colors.primary}"></span>${t.code}</button>`).join("");
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => { activeTab = b.dataset.tab; render(); });
+}
+
+function renderOverview(){
+  const buys = allBuys();
+  const totalSpent = DATA.teams.reduce((s,t) => s + spent(t), 0);
+  const top = buys.slice().sort((a,b) => b.p.price - a.p.price).slice(0, 10);
+  const feed = buys.slice().sort((a,b) => (b.p.time || "").localeCompare(a.p.time || "") || b.p.price - a.p.price);
+  let html = `<div class="grid">
+    <div class="card"><h2>Purse remaining by team</h2><p class="hint">Money left to spend at the auction, in INR crore.</p><div id="chPurse"></div></div>
+    <div class="card"><h2>Auction spend by team</h2><p class="hint">Total spent on players bought at this auction so far.</p><div id="chSpend"></div></div>
+    <div class="card"><h2>Top 10 buys</h2><p class="hint">Most expensive players sold at this auction.</p><div id="chTop"></div></div>
+    <div class="card"><h2>Squad role mix by team</h2><p class="hint">Share of batters, bowlers, all-rounders and wicketkeepers in each squad (retained plus bought).</p><div id="chRoles"></div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Latest buys</h2><p class="hint">Newest sales first. Total auction spend so far: <b>${money(totalSpent)}</b> across <b>${buys.length}</b> players.</p><div id="feed"></div></div>`;
+  document.getElementById("main").innerHTML = html;
+
+  const purseRows = DATA.teams.map(t => ({label:t.code, value:remaining(t), team:t})).sort((a,b) => b.value - a.value);
+  barChart(document.getElementById("chPurse"), purseRows, Math.max(...purseRows.map(r => r.value), 1),
+    r => r.team.colors.primary, v => money(v));
+  const spendRows = DATA.teams.map(t => ({label:t.code, value:spent(t), team:t})).sort((a,b) => b.value - a.value);
+  barChart(document.getElementById("chSpend"), spendRows, Math.max(...spendRows.map(r => r.value), 1),
+    r => r.team.colors.primary, v => money(v));
+  if (top.length){
+    barChart(document.getElementById("chTop"),
+      top.map(x => ({label:x.p.name, value:x.p.price, team:x.team})),
+      top[0].p.price, r => r.team.colors.primary,
+      v => money(v));
+    document.getElementById("chTop").insertAdjacentHTML("beforeend",
+      `<p class="hint" style="margin-top:8px">Team shown by bar colour. Full details are on each team tab.</p>`);
+  } else {
+    document.getElementById("chTop").innerHTML =
+      `<div class="empty">No players sold yet. The auction starts at ${esc(DATA.meta.startTimeIST)} on ${esc(DATA.meta.date)}; the top buys chart fills in as sales are recorded.</div>`;
+  }
+  const rolesEl = document.getElementById("chRoles");
+  rolesEl.innerHTML = DATA.teams.map(t => {
+    const c = roleCounts(squad(t)), tot = squad(t).length || 1;
+    const segs = Object.entries(c).filter(([,n]) => n > 0).map(([role,n]) =>
+      `<div style="width:${(n/tot*100).toFixed(1)}%;background:${ROLE_COLORS[role]};height:100%" title="${ROLE_LABEL[role]} ${n}"></div>`).join("");
+    return `<div class="bar-row"><div><b>${t.code}</b></div>
+      <div class="bar-track" style="display:flex">${segs}</div>
+      <div class="bar-val">${squad(t).length} players</div></div>`;
+  }).join("") + `<div class="legend" style="margin-top:8px">${Object.entries(ROLE_COLORS).map(([r,col]) =>
+      `<span style="margin-right:14px"><i style="background:${col}"></i>${ROLE_LABEL[r]}</span>`).join("")}</div>`;
+
+  const feedEl = document.getElementById("feed");
+  if (feed.length){
+    feedEl.innerHTML = feed.map(({team, p}) => `
+      <div class="feed-item">
+        ${p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}">` : `<div class="avatar" style="background:${team.colors.primary};color:${team.colors.text}">${initials(p.name)}</div>`}
+        <div class="who"><b>${esc(p.name)}</b><div>${esc(team.name)} · ${ROLE_LABEL[p.role] || esc(p.role)}${p.time ? " · " + esc(p.time) : ""}</div></div>
+        <div class="amt">${money(p.price)}</div></div>`).join("");
+  } else {
+    feedEl.innerHTML = `<div class="empty">Nothing sold yet. This feed updates live during the auction, newest sale first.</div>`;
+  }
+}
+
+function renderTeam(t){
+  const rem = remaining(t), sp = spent(t);
+  const counts = roleCounts(squad(t));
+  const boughtRows = t.bought.length ? `<div class="players">${t.bought.map(p => playerCard(p, t, true)).join("")}</div>`
+    : `<div class="empty">No buys recorded yet for ${esc(t.name)}. Sales will appear here live during the auction.</div>`;
+  const repl = (t.replacements && t.replacements.length)
+    ? `<div class="players">${t.replacements.map(p => playerCard(p, t, true)).join("")}</div>`
+    : `<div class="empty">No replacement signings announced yet.</div>`;
+  const retainedRows = t.retained.map(p =>
+    `<tr><td>${esc(p.name)}</td><td>${ROLE_LABEL[p.role] || esc(p.role)}</td>
+     <td>${p.nationality && p.nationality !== "IND" ? "Overseas" : "Indian"}</td>
+     <td class="num">${p.price ? money(p.price) : "n/a"}</td></tr>`).join("");
+  const releasedChips = t.released.map(p =>
+    `<span class="chip">${esc(p.name)} <small>· ${ROLE_LABEL[p.role] || esc(p.role)}${p.note ? " · " + esc(p.note) : ""}</small></span>`).join("");
+  document.getElementById("main").innerHTML = `
+  <div class="card">
+    <div class="teamhead">
+      <div class="badge" style="background:${t.colors.primary};color:${t.colors.text}">${t.code}</div>
+      <div><h2 style="font-size:24px">${esc(t.name)}</h2>
+      <div class="sub">${esc(t.city)} · Squad ${squad(t).length} of 25 · Overseas ${overseasCount(t)} of 8 · Slots open at auction start: ${t.slotsOpen} (${t.overseasSlotsOpen} overseas)</div></div>
+    </div>
+    <div class="money">
+      <div class="stat"><b>${money(t.purseStart)}</b><span>Purse at start</span></div>
+      <div class="stat"><b>${money(sp)}</b><span>Spent at auction</span></div>
+      <div class="stat"><b>${money(rem)}</b><span>Purse remaining</span></div>
+      <div class="stat"><b>${money(t.retentionSpend)}</b><span>Spent on retentions</span></div>
+      <div class="stat"><b>${t.bought.length}</b><span>Players bought</span></div>
+    </div>
+    <h3>Bought at the 2027 auction</h3>${boughtRows}
+    <h3>Replacement signings</h3>${repl}
+    <h3>Squad role mix</h3><div id="teamDonut"></div>
+    <h3>Retained players</h3>
+    <table><thead><tr><th>Player</th><th>Role</th><th>Type</th><th class="num">Retention price</th></tr></thead>
+    <tbody>${retainedRows}</tbody></table>
+    <p class="hint" style="margin-top:8px">Retention price shown only where the figure was publicly reported; n/a means the price was not published in the sources used.</p>
+    <h3>Released before the auction (${t.released.length})</h3>
+    <div class="chips">${releasedChips}</div>
+  </div>`;
+  donut(document.getElementById("teamDonut"), counts, 140);
+}
+
+function render(){
+  renderTabs();
+  const m = DATA.meta;
+  document.getElementById("metaLine").innerHTML =
+    `${esc(m.date)} · ${esc(m.venue)} · Starts ${esc(m.startTimeIST)} · ${m.playersInAuction} players in the final list · ` +
+    `${m.totalSlots} slots (${m.overseasSlots} overseas) · Salary cap ${money(m.salaryCap)} per team<br>${esc(m.status)}`;
+  const totalPurse = DATA.teams.reduce((s,t) => s + remaining(t), 0);
+  const buys = allBuys();
+  document.getElementById("leagueStats").innerHTML = `
+    <div class="stat"><b>${money(totalPurse)}</b><span>Purse remaining, all teams</span></div>
+    <div class="stat"><b>${buys.length}</b><span>Players sold</span></div>
+    <div class="stat"><b>${money(DATA.teams.reduce((s,t) => s + spent(t), 0))}</b><span>Total auction spend</span></div>
+    <div class="stat"><b>${DATA.teams.reduce((s,t) => s + squad(t).length, 0)}</b><span>Players in squads</span></div>`;
+  document.getElementById("updatedLine").textContent = "Data last updated: " + new Date(m.lastUpdated).toLocaleString();
+  document.getElementById("sources").textContent = "Sources: " + m.sources.join(" · ");
+  if (activeTab === "overview") renderOverview();
+  else { const t = DATA.teams.find(x => x.code === activeTab); if (t) renderTeam(t); else renderOverview(); }
+}
+
+function load(){
+  fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => { DATA = d; render(); })
+    .catch(() => { document.getElementById("metaLine").textContent = "Could not load data.json. If you opened this file directly, serve the folder over HTTP instead."; });
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
