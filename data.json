@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Thirty one players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys in the uncapped spinners set: Bailapudi Yeswanth to SRH, Kartik Chadha to PBKS for INR 65 lakh and Badal Rawat to RCB at the base price of INR 30 lakh. The capped all-rounders set is under way, with Keemo Paul, Wiaan Mulder and Nikhil Chaudhary unsold so far.",
-    "lastUpdated": "2026-12-16T10:31:34Z",
+    "status": "Auction live in Goa. Thirty four players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys: Sonny Baker to DC for INR 24 crore, Dan Lawrence to KKR for INR 9 crore and Tom Curran to RCB for INR 2 crore, a buy that completes RCB's 25 man squad. The capped fast bowlers set is under way.",
+    "lastUpdated": "2026-12-16T10:41:27Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -480,6 +480,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:49 IST"
+        },
+        {
+          "name": "Sonny Baker",
+          "role": "BOWL",
+          "price": 24.0,
+          "nationality": "ENG",
+          "photo": null,
+          "time": "2026-12-16 16:09 IST"
         }
       ],
       "replacements": []
@@ -919,6 +927,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 15:19 IST"
+        },
+        {
+          "name": "Dan Lawrence",
+          "role": "AR",
+          "price": 9.0,
+          "nationality": "ENG",
+          "photo": null,
+          "time": "2026-12-16 16:03 IST"
         }
       ],
       "replacements": []
@@ -1969,6 +1985,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 15:39 IST"
+        },
+        {
+          "name": "Tom Curran",
+          "role": "AR",
+          "price": 2.0,
+          "nationality": "ENG",
+          "photo": null,
+          "time": "2026-12-16 15:59 IST"
         }
       ],
       "replacements": []
