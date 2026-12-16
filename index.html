@@ -173,6 +173,28 @@ function playerBars(el, t){
         `<span style="margin-right:14px"><i style="background:${col}"></i>${ROLE_LABEL[r]}</span>`).join("")}<span style="color:var(--muted)">NEW = bought at this auction · OS = overseas</span></div>`;
 }
 
+function roleSpendBars(el, t){
+  const sums = {BAT:0, BOWL:0, AR:0, WK:0};
+  squad(t).forEach(p => { if (sums[p.role] !== undefined) sums[p.role] += (p.price || 0); });
+  const rows = Object.entries(sums).filter(([,v]) => v > 0).sort((a,b) => b[1] - a[1]);
+  const max = Math.max(...rows.map(([,v]) => v), 1);
+  el.innerHTML = rows.map(([role, v]) => `<div class="pbar-row">
+      <div>${ROLE_LABEL[role]}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(v / max * 100).toFixed(1)}%;background:${ROLE_COLORS[role]}"></div></div>
+      <div class="bar-val">${money(Math.round(v * 100) / 100)}</div></div>`).join("");
+}
+
+function topShare(el, t){
+  const cap = DATA.meta.salaryCap || 130;
+  const ps = squad(t).slice().sort((a,b) => (b.price || 0) - (a.price || 0));
+  const top3 = ps.slice(0, 3).reduce((s,p) => s + (p.price || 0), 0);
+  const pct = Math.round(top3 / cap * 100);
+  el.innerHTML = `<div class="capbar"><div style="width:${pct}%;background:var(--accent)"></div></div>
+    <p class="hint" style="margin-top:8px">The top 3 most expensive players (${ps.slice(0,3).map(p => esc(p.name)).join(", ")}) take
+    <b>${money(Math.round(top3 * 100) / 100)}</b>, which is <b>${pct}%</b> of the ${money(cap)} cap.
+    The other ${ps.length - 3} squad players share the rest.</p>`;
+}
+
 function roleCounts(players){
   const c = {BAT:0, BOWL:0, AR:0, WK:0};
   players.forEach(p => { if (c[p.role] !== undefined) c[p.role]++; });
@@ -311,6 +333,10 @@ function renderTeam(t){
     <h3>Squad value map</h3>
     <p class="hint">Every player in the squad ranked by price and coloured by role. Bar length is relative to the squad's most expensive player.</p>
     <div id="playerBars"></div>
+    <h3>Where the money sits, by role</h3>
+    <p class="hint">Total squad spend (retentions plus buys) grouped by role, so you can see what the team values most.</p>
+    <div id="roleSpend"></div>
+    <h3>Top heavy or balanced?</h3><div id="topShare"></div>
     <h3>Bought at the 2027 auction</h3>${boughtRows}
     <h3>Replacement signings</h3>${repl}
     <h3>Squad role mix</h3><div id="teamDonut"></div>
@@ -323,6 +349,8 @@ function renderTeam(t){
   donut(document.getElementById("teamDonut"), counts, 140);
   capBar(document.getElementById("capBar"), t);
   playerBars(document.getElementById("playerBars"), t);
+  roleSpendBars(document.getElementById("roleSpend"), t);
+  topShare(document.getElementById("topShare"), t);
 }
 
 function render(){
