@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Thirty six players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys: Mahli Beardman to DC for INR 4.4 crore and Spencer Johnson to LSG for INR 2 crore at his base price. The capped fast bowlers set has finished and the auction is on a 30 minute break before the accelerated auction.",
-    "lastUpdated": "2026-12-16T11:08:00Z",
+    "status": "Auction live in Goa. Forty one players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Sonny Baker to DC for INR 24 crore, uncapped wicketkeeper Siddharth Joon to LSG for INR 19.75 crore and uncapped leg spinner Bailapudi Yeswanth to SRH for INR 15.25 crore. Latest buys in the accelerated round: Samant Jakhar to CSK for INR 5.2 crore, and Ashwin Hebbar to DC, Md Kounain Quraishi to GT, Yudhvir Singh to KKR and Jhathavedh Subramanyan to MI, each for INR 30 lakh.",
+    "lastUpdated": "2026-12-16T11:40:00Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -26,7 +26,10 @@
       "Crictoday IPL 2027 auction live blog, Dec 16, 2026",
       "Heavy IPL 2027 auction sold players list, Dec 16, 2026",
       "CricketAddictor IPL 2027 auction reports, Dec 16, 2026",
-      "CricTracker IPL 2027 auction live blog, Dec 16, 2026"
+      "CricTracker IPL 2027 auction live blog, Dec 16, 2026",
+      "Wisden IPL 2027 auction live blog, Dec 16, 2026",
+      "MyKhel IPL 2027 auction live blog, Dec 16, 2026",
+      "Crex IPL 2027 auction live blog, Dec 16, 2026"
     ]
   },
   "teams": [
@@ -277,6 +280,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 13:42 IST"
+        },
+        {
+          "name": "Samant Jakhar",
+          "role": "AR",
+          "price": 5.2,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 17:02 IST"
         }
       ],
       "replacements": []
@@ -495,6 +506,14 @@
           "nationality": "AUS",
           "photo": null,
           "time": "2026-12-16 16:10 IST"
+        },
+        {
+          "name": "Ashwin Hebbar",
+          "role": "BAT",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 16:57 IST"
         }
       ],
       "replacements": []
@@ -709,6 +728,14 @@
           "nationality": "RSA",
           "photo": null,
           "time": "2026-12-16 12:42 IST"
+        },
+        {
+          "name": "Md Kounain Quraishi",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 16:58 IST"
         }
       ],
       "replacements": []
@@ -942,6 +969,14 @@
           "nationality": "ENG",
           "photo": null,
           "time": "2026-12-16 16:03 IST"
+        },
+        {
+          "name": "Yudhvir Singh",
+          "role": "AR",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 17:02 IST"
         }
       ],
       "replacements": []
@@ -1356,6 +1391,14 @@
           "nationality": "SRL",
           "photo": null,
           "time": "2026-12-16 12:33 IST"
+        },
+        {
+          "name": "Jhathavedh Subramanyan",
+          "role": "BOWL",
+          "price": 0.3,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 17:06 IST"
         }
       ],
       "replacements": []
