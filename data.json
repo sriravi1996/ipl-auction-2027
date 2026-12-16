@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Set 2 (capped all-rounders) under way: Nathan Smith is the second buy, to CSK for INR 2 crore. Set 1 (capped batters) done: Shimron Hetmyer to SRH for INR 2 crore; Devon Conway, Mayank Agarwal, Karun Nair and Sineth Jayawardena went unsold.",
-    "lastUpdated": "2026-12-16T06:21:58Z",
+    "status": "Auction live in Goa. Set 3 (capped wicketkeepers) under way: Shai Hope is the latest buy, to SRH for INR 3.8 crore. Biggest buy so far is Ben Stokes, to KKR for INR 14 crore. Four players sold so far.",
+    "lastUpdated": "2026-12-16T06:32:46Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -19,7 +19,9 @@
       "Sportskeeda and iplretention.in retention fee lists (cross-checks)",
       "IPL official auction portal (iplt20.com/auction/2027), sold and unsold lists, Dec 16, 2026",
       "Cricbuzz and CricTracker IPL 2027 auction live blogs, Dec 16, 2026",
-      "Hindu BusinessLine IPL 2027 auction live blog, Dec 16, 2026"
+      "Hindu BusinessLine IPL 2027 auction live blog, Dec 16, 2026",
+      "IPL official auction portal (iplt20.com/auction/2027), sold list, Dec 16, 2026",
+      "Cricbuzz IPL 2027 auction live blog, Dec 16, 2026"
     ]
   },
   "teams": [
@@ -830,7 +832,16 @@
           "role": "AR"
         }
       ],
-      "bought": [],
+      "bought": [
+        {
+          "name": "Ben Stokes",
+          "role": "AR",
+          "price": 14.0,
+          "nationality": "ENG",
+          "photo": null,
+          "time": "2026-12-16 11:58 IST"
+        }
+      ],
       "replacements": []
     },
     {
@@ -1965,6 +1976,14 @@
           "nationality": "WI",
           "photo": null,
           "time": "2026-12-16 11:38 IST"
+        },
+        {
+          "name": "Shai Hope",
+          "role": "WK",
+          "price": 3.8,
+          "nationality": "WI",
+          "photo": null,
+          "time": "2026-12-16 12:01 IST"
         }
       ],
       "replacements": []
