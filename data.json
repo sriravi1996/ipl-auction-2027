@@ -8,8 +8,8 @@
     "playersInAuction": 282,
     "totalSlots": 66,
     "overseasSlots": 25,
-    "status": "Auction live in Goa. Set 4 (capped fast bowlers) under way: Anrich Nortje to GT for INR 3.20 crore and Akash Deep to PBKS for INR 3.20 crore are the latest buys, with Trent Boult under the hammer. Matheesha Pathirana remains the biggest buy so far, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Nine players sold so far.",
-    "lastUpdated": "2026-12-16T07:20:34Z",
+    "status": "Auction live in Goa. Twelve players sold so far. Matheesha Pathirana remains the biggest buy, to MI for INR 28 crore, the most expensive buy in IPL auction history, followed by Ben Stokes to KKR for INR 14 crore. Latest buys: Trent Boult to PBKS for INR 5.20 crore, Deepak Chahar to LSG for INR 4 crore, Tushar Deshpande to CSK for INR 3.20 crore.",
+    "lastUpdated": "2026-12-16T07:31:23Z",
     "sources": [
       "Wisden, IPL 2027 retention list (Nov 17, 2026)",
       "Economic Times / IPL official pre-auction ledger (Dec 11, 2026)",
@@ -250,6 +250,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 12:11 IST"
+        },
+        {
+          "name": "Tushar Deshpande",
+          "role": "BOWL",
+          "price": 3.2,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 12:57 IST"
         }
       ],
       "replacements": []
@@ -1050,7 +1058,16 @@
           "role": "BAT"
         }
       ],
-      "bought": [],
+      "bought": [
+        {
+          "name": "Deepak Chahar",
+          "role": "BOWL",
+          "price": 4.0,
+          "nationality": "IND",
+          "photo": null,
+          "time": "2026-12-16 12:52 IST"
+        }
+      ],
       "replacements": []
     },
     {
@@ -1434,6 +1451,14 @@
           "nationality": "IND",
           "photo": null,
           "time": "2026-12-16 12:41 IST"
+        },
+        {
+          "name": "Trent Boult",
+          "role": "BOWL",
+          "price": 5.2,
+          "nationality": "NZL",
+          "photo": null,
+          "time": "2026-12-16 12:47 IST"
         }
       ],
       "replacements": []
